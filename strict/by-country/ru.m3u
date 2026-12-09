@@ -1,0 +1,705 @@
+#EXTM3U x-tvg-url="" x-playlist-name="Custom Auto IPTV (Strict) - Russia"
+#EXTINF:-1 group-title="Russia" tvg-country="RU" tvg-id="SolovyovLive.ru" tvg-logo="https://i.imgur.com/v0OYe1d.png" tvg-name="Соловьёв Live",Solovyov Live
+https://stream.smotrim.ru/hls/solovievlive/playlist.m3u8?entity=channel&id=292&sign=83652f1317ad220efe74a7606d9a7f37
+#EXTINF:-1 group-title="Russia" http-referrer="https://odysee.com/" http-user-agent="" tvg-id="RT.ru@SD" tvg-name="RT" x-labels="Not 24/7" x-quality="1080p",RT
+#EXTVLCOPT:http-referrer=https://odysee.com/
+https://cloud.odysee.live/content/fdd11cb3ab75f95efb7b3bc2d726aa13ac915b66/master.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="VIVARussia.ru@SD" tvg-name="VIVA Russia" x-labels="" x-quality="1080p",VIVA Russia
+https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="https://odysee.com/" http-user-agent="" tvg-id="RTenEspanol.ru@SD" tvg-name="RT en Espanol" x-labels="" x-quality="1080p",RT en Espanol
+#EXTVLCOPT:http-referrer=https://odysee.com/
+https://cloud.odysee.live/content/9f638b94d11d879726ae55dd5a0923621b96a45b/master.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="TVRain.nl@SD" tvg-name="TV Rain" x-labels="Geo-blocked" x-quality="1080p",TV Rain
+https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Smotrim100Gorkogo.ru@SD" tvg-name="Smotrim 100% Gorkogo" x-labels="" x-quality="1080p",Smotrim 100% Gorkogo
+https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Smotrim100Lyubov.ru@SD" tvg-name="Smotrim 100% Lyubov" x-labels="" x-quality="720p",Smotrim 100% Lyubov
+https://stream.smotrim.ru/hls/fasttv01/playlist_2.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="3ABNRussia.ru@SD" tvg-name="3ABN Russia" x-labels="" x-quality="720p",3ABN Russia
+https://3abn.bozztv.com/3abn2/Rus_live/smil:Rus_live.smil/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="NTVSeries.ru@SD" tvg-name="NTV Series" x-labels="" x-quality="576p",NTV Series
+https://cdn.ntv.ru/th_serial/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="StarCinema.ru@SD" tvg-name="Star Cinema" x-labels="" x-quality="",Star Cinema
+https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="StarFamily.ru@SD" tvg-name="Star Family" x-labels="" x-quality="1080p",Star Family
+https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="CurrentTimeTV.cz@SD" tvg-name="Current Time TV" x-labels="" x-quality="",Current Time TV
+https://dash3.antik.sk/live/test_current_time_atktv/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Smotrim100Prazdnik.ru@SD" tvg-name="Smotrim 100% Prazdnik" x-labels="" x-quality="720p",Smotrim 100% Prazdnik
+https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="KulinarTV.ru@SD" tvg-name="Kulinar TV" x-labels="" x-quality="576p",Kulinar TV
+https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Smotrim100k1.ru@SD" tvg-name="Smotrim 100% k 1" x-labels="" x-quality="1080p",Smotrim 100% k 1
+https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="VestiFM.ru@HD" tvg-name="Vesti FM" x-labels="" x-quality="720p",Vesti FM
+https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Smotrim100Klassika.ru@SD" tvg-name="Smotrim 100% Klassika" x-labels="" x-quality="720p",Smotrim 100% Klassika
+https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNADetective.ru@HD" tvg-name="ANTENNA Detective" x-labels="" x-quality="",ANTENNA Detective
+https://live.antenna-tv.com/detektivy/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="TheExplorers.ru@SD" tvg-name="The Explorers" x-labels="" x-quality="1080p",The Explorers
+https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Enisey.ru@SD" tvg-name="Enisey" x-labels="Not 24/7" x-quality="1080p",Enisey
+https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="AngelTV.in@Russian" tvg-name="Angel TV" x-labels="" x-quality="720p",Angel TV
+https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Smotrim100Detskoe.ru@SD" tvg-name="Smotrim 100% Detskoe" x-labels="" x-quality="720p",Smotrim 100% Detskoe
+https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="CityEdenTV.ru@HD" tvg-name="City Eden TV" x-labels="Not 24/7" x-quality="",City Eden TV
+https://cityeden.catcast.tv/content/34246/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="CityEdenKinoAction.ru@HD" tvg-name="City Eden KinoAction" x-labels="Not 24/7" x-quality="",City Eden KinoAction
+https://cityeden.catcast.tv/content/41333/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="CityEdenKinoMistika.ru@HD" tvg-name="City Eden KinoMistika" x-labels="Not 24/7" x-quality="",City Eden KinoMistika
+https://cityeden.catcast.tv/content/40783/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="NVKSakha.ru@SD" tvg-name="NVK Sakha" x-labels="Not 24/7" x-quality="1080p",NVK Sakha
+https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="CityEdenKinoAsia.ru@HD" tvg-name="City Eden KinoAsia" x-labels="Not 24/7" x-quality="",City Eden KinoAsia
+https://cityeden.catcast.tv/content/34393/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="CityEdenTeleNovella.ru@HD" tvg-name="City Eden TeleNovella" x-labels="Not 24/7" x-quality="",City Eden TeleNovella
+https://cityeden.catcast.tv/content/46209/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="CityEdenKinoDok.ru@HD" tvg-name="City Eden KinoDok" x-labels="Not 24/7" x-quality="",City Eden KinoDok
+https://cityeden.catcast.tv/content/38354/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="CityEdenKinoKlassika.ru@HD" tvg-name="City Eden KinoKlassika" x-labels="Not 24/7" x-quality="",City Eden KinoKlassika
+https://cityeden.catcast.tv/content/34185/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Muzyka1.ru@International" tvg-name="Muzyka 1" x-labels="Not 24/7" x-quality="",Muzyka 1
+https://kino-1.catcast.tv/content/37742/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="RadioRossii.ru@HD" tvg-name="Radio Rossii" x-labels="" x-quality="720p",Radio Rossii
+https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="StranaFM.ru@SD" tvg-name="Strana FM" x-labels="" x-quality="720p",Strana FM
+https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Smotrim100Talkshow.ru@SD" tvg-name="Smotrim 100% Talk-show" x-labels="" x-quality="1080p",Smotrim 100% Talk-show
+https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Smotrim100Muzhskoe.ru@SD" tvg-name="Smotrim 100% Muzhskoe" x-labels="" x-quality="720p",Smotrim 100% Muzhskoe
+https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNAAnime.ru@HD" tvg-name="ANTENNA Anime" x-labels="" x-quality="",ANTENNA Anime
+https://live.antenna-tv.com/anime/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Kinoseriya.ru@SD" tvg-name="Kinoseriya" x-labels="" x-quality="576p",Kinoseriya
+https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="HopeChannelRussia.ru@SD" tvg-name="Hope Channel Russia" x-labels="" x-quality="720p",Hope Channel Russia
+https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="MuzykaKino.ru@International" tvg-name="Muzyka Kino" x-labels="Not 24/7" x-quality="",Muzyka Kino
+https://kino-1.catcast.tv/content/37739/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Arktika24.ru@SD" tvg-name="Arktika 24" x-labels="" x-quality="1080p",Arktika 24
+https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="NTVVitrina.ru@SD" tvg-name="NTV Vitrina" x-labels="" x-quality="720p",NTV Vitrina
+https://cdn.ntv.ru/vitrina/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="NikaTV.ru@SD" tvg-name="Nika TV" x-labels="Not 24/7" x-quality="576p",Nika TV
+https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="HuzurTV.ru@SD" tvg-name="Huzur TV" x-labels="Not 24/7" x-quality="1080p",Huzur TV
+https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Yuvelirochka.ru@SD" tvg-name="Yuvelirochka" x-labels="" x-quality="576p",Yuvelirochka
+https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNACartoons.ru@HD" tvg-name="ANTENNA Cartoons" x-labels="" x-quality="",ANTENNA Cartoons
+https://live.antenna-tv.com/multfilmy/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Dorama.ru@SD" tvg-name="Dorama" x-labels="" x-quality="576p",Dorama
+https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="EuronewsRussian.fr@SD" tvg-name="Euronews Russian" x-labels="" x-quality="720p",Euronews Russian
+https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Maidan.ru@SD" tvg-name="Maidan" x-labels="" x-quality="720p",Maidan
+https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="NTM.ru@SD" tvg-name="NTM" x-labels="Not 24/7" x-quality="720p",NTM
+https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Smotrim100Fakty.ru@SD" tvg-name="Smotrim 100% Fakty" x-labels="" x-quality="720p",Smotrim 100% Fakty
+https://stream.smotrim.ru/hls/fasttv06/playlist_3.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Volgograd24.ru@SD" tvg-name="Volgograd 24" x-labels="" x-quality="1080p",Volgograd 24
+https://live-gtrk.smotrim.ru/vgtrk/volgograd/russia1-hd/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="5minuttishiny.ru@SD" tvg-name="5 minut tishiny" x-labels="" x-quality="1080p",5 minut tishiny
+https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="HorosheeKino.ru@SD" tvg-name="Horoshee Kino" x-labels="" x-quality="720p",Horoshee Kino
+https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="BabyTime.ru@SD" tvg-name="Baby Time" x-labels="" x-quality="576p",Baby Time
+https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="MoskvaDoveriye.ru@SD" tvg-name="Moskva. Doveriye" x-labels="" x-quality="576p",Moskva. Doveriye
+https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Vostok24.ru@SD" tvg-name="Vostok 24" x-labels="" x-quality="1080p",Vostok 24
+https://live-gtrk.smotrim.ru/vgtrk/vladivostok/vostok24-hd/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Russia1.ru@HD" tvg-name="Russia-1" x-labels="" x-quality="1080p",Russia-1
+https://live-gtrk.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="VitrinaTV.ru@SD" tvg-name="Vitrina TV" x-labels="" x-quality="720p",Vitrina TV
+https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="MuzSoyuz.ru@SD" tvg-name="Muz Soyuz" x-labels="" x-quality="576p",Muz Soyuz
+https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Russia24.ru@HD" tvg-name="Russia-24" x-labels="" x-quality="1080p",Russia-24
+https://live-gtrk.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="TelekanalKrasnodar.ru@HD" tvg-name="Telekanal Krasnodar" x-labels="" x-quality="1080p",Telekanal Krasnodar
+https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="86.ru@SD" tvg-name="86" x-labels="Not 24/7" x-quality="1080p",86
+https://sitv.ru/hls/s86.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Tolk.ru@HD" tvg-name="Tolk" x-labels="" x-quality="720p",Tolk
+https://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Soyuz.ru@SD" tvg-name="Soyuz" x-labels="" x-quality="576p",Soyuz
+https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer" tvg-id="LenTV24.ru@SD" tvg-name="LenTV24" x-labels="Geo-blocked" x-quality="540p",LenTV24
+#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
+https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_LENTVSD/variant.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="SmotrimChestnyyDetektiv.ru@SD" tvg-name="Smotrim Chestnyy Detektiv" x-labels="" x-quality="1080p",Smotrim Chestnyy Detektiv
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="UgraTV.ru@SD" tvg-name="Ugra-TV" x-labels="" x-quality="1080p",Ugra-TV
+https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0" tvg-id="Channel8Novosibirsk.ru@SD" tvg-name="Channel 8 Novosibirsk" x-labels="" x-quality="480i",Channel 8 Novosibirsk
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="OTVPrim.ru@SD" tvg-name="OTV-Prim" x-labels="" x-quality="720p",OTV-Prim
+https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer" tvg-id="Channel5.ru@SD" tvg-name="Channel 5" x-labels="Geo-blocked" x-quality="540p",Channel 5
+#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
+https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Moskva24.ru@SD" tvg-name="Moskva 24" x-labels="" x-quality="1080p",Moskva 24
+https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Ural24.ru@SD" tvg-name="Ural 24" x-labels="" x-quality="1080p",Ural 24
+https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Bashkortostan24.ru@SD" tvg-name="Bashkortostan 24" x-labels="" x-quality="1080p",Bashkortostan 24
+https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" tvg-id="Channel5International.ru@SD" tvg-name="Channel 5 International" x-labels="" x-quality="576i",Channel 5 International
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="NTS.ru@SD" tvg-name="NTS" x-labels="Not 24/7" x-quality="1080p",NTS
+https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ShoppingLive.ru@SD" tvg-name="Shopping Live" x-labels="" x-quality="720p",Shopping Live
+https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer" tvg-id="SanktPeterburg.ru@SD" tvg-name="Sankt-Peterburg" x-labels="" x-quality="",Sankt-Peterburg
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_SPBREGIONALHD/variant.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="TVCentr.ru@SD" tvg-name="TV Centr" x-labels="" x-quality="576p",TV Centr
+https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Channel12.ru@SD" tvg-name="Channel 12" x-labels="" x-quality="1080p",Channel 12
+https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Kino1.ru@International" tvg-name="Kino 1" x-labels="Not 24/7" x-quality="",Kino 1
+https://autopilot.catcast.tv/content/38617/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer" tvg-id="TNT4.ru@SD" tvg-name="TNT4" x-labels="Geo-blocked" x-quality="450p",TNT4
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="BigAsia.ru@SD" tvg-name="Big Asia" x-labels="" x-quality="720p",Big Asia
+https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" tvg-id="DumaTV.ru@SD" tvg-name="Duma TV" x-labels="Not 24/7" x-quality="1080p",Duma TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+https://dumatv.iptv2022.com/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="RussiaK.ru@Plus2" tvg-name="Russia-K" x-labels="" x-quality="1080p",Russia-K
+https://live-gtrk.smotrim.ru/vgtrk/2/kultura-hd/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Shef.ru@SD" tvg-name="Shef" x-labels="" x-quality="1080p",Shef
+https://cdn-dvr.ntv.ru/Shef/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="360.ru@SD" tvg-name="360°" x-labels="" x-quality="1080p",360°
+https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="NashaTema.ru@SD" tvg-name="Nasha Tema" x-labels="" x-quality="1080p",Nasha Tema
+https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Zapad24.ru@SD" tvg-name="Zapad 24" x-labels="" x-quality="1080p",Zapad 24
+https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer" tvg-id="NovgorOblTV.ru@HD" tvg-name="NovgorOblTV" x-labels="Geo-blocked" x-quality="",NovgorOblTV
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Legendarnyy24.ru@SD" tvg-name="Legendarnyy 24" x-labels="" x-quality="",Legendarnyy 24
+https://sevas.1tvcrimea.ru/legendarniy24.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Nevskiy.ru@SD" tvg-name="Nevskiy" x-labels="" x-quality="1080p",Nevskiy
+https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Sibir24.ru@KYA" tvg-name="Sibir 24" x-labels="" x-quality="1080p",Sibir 24
+https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/sibir24-hd/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer" tvg-id="STSLove.ru@SD" tvg-name="STS Love" x-labels="Geo-blocked" x-quality="540p",STS Love
+#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Balabol.ru@SD" tvg-name="Balabol" x-labels="" x-quality="1080p",Balabol
+https://cdn-dvr.ntv.ru/Balabol/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer" tvg-id="NTK21.ru@HD" tvg-name="NTK 21" x-labels="Geo-blocked" x-quality="",NTK 21
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Surgut24.ru@SD" tvg-name="Surgut 24" x-labels="" x-quality="",Surgut 24
+https://sitv.ru/vgtrk/stv.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Radio1.ru@SD" tvg-name="Radio 1" x-labels="Geo-blocked" x-quality="720p",Radio 1
+https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="PerviyKrymskiy.ru@SD" tvg-name="Perviy Krymskiy" x-labels="" x-quality="720p",Perviy Krymskiy
+https://live1.1tvcrimea.ru/1tvcrimea.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="NizhniyNovgorod24.ru@SD" tvg-name="Nizhniy Novgorod 24" x-labels="" x-quality="1080p",Nizhniy Novgorod 24
+https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Millet.ru@SD" tvg-name="Millet" x-labels="" x-quality="720p",Millet
+https://live1.1tvcrimea.ru/milletlive.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="AstrahanRuTV.ru@SD" tvg-name="Astrahan.Ru TV" x-labels="" x-quality="480p",Astrahan.Ru TV
+https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer" tvg-id="Prima.ru@SD" tvg-name="Prima" x-labels="Geo-blocked" x-quality="1080p",Prima
+#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R11_OTT_SIB_KRSK_STS/variant.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer" tvg-id="Che.ru@SD" tvg-name="Che!" x-labels="Geo-blocked" x-quality="540p",Che!
+#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
+https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="KVNTV.ru@SD" tvg-name="KVN TV" x-labels="" x-quality="576p",KVN TV
+https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Channel8.ru@SD" tvg-name="Channel 8" x-labels="" x-quality="576p",Channel 8
+https://v4.proofix.ru/8tv-russia/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNAEpicsLegends.ru@HD" tvg-name="ANTENNA Epics & Legends" x-labels="" x-quality="",ANTENNA Epics & Legends
+https://live.antenna-tv.com/epos/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Spas.ru@SD" tvg-name="Spas" x-labels="" x-quality="576p",Spas
+https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Skorayapomoshch.ru@SD" tvg-name="Skoraya pomoshch" x-labels="" x-quality="1080p",Skoraya pomoshch
+https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Pes.ru@SD" tvg-name="Pes" x-labels="" x-quality="1080p",Pes
+https://cdn-dvr.ntv.ru/Pes/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="NTVMir.ru@SD" tvg-name="NTV Mir" x-labels="" x-quality="576p",NTV Mir
+https://streaming.thestream.cyou/live/213.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Sever.ru@SD" tvg-name="Sever" x-labels="" x-quality="1080p",Sever
+https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="TNVPlanet.ru@SD" tvg-name="TNV-Planet" x-labels="" x-quality="576p",TNV-Planet
+https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNAHorrorComedy.ru@HD" tvg-name="ANTENNA Horror Comedy" x-labels="" x-quality="",ANTENNA Horror Comedy
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Muzhskoy.ru@HD" tvg-name="Muzhskoy" x-labels="" x-quality="1080p",Muzhskoy
+https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNANoir.ru@HD" tvg-name="ANTENNA Noir" x-labels="" x-quality="",ANTENNA Noir
+https://live.antenna-tv.com/noir/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="FONTV.ru@HD" tvg-name="FON TV" x-labels="" x-quality="1080p",FON TV
+https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="BST.ru@SD" tvg-name="BST" x-labels="" x-quality="576p",BST
+https://bsttv.bonus-tv.ru/cdn/bst/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="TeleDom.ru@SD" tvg-name="TeleDom" x-labels="" x-quality="",TeleDom
+https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="KurajTV.ru@SD" tvg-name="Kuraj-TV" x-labels="" x-quality="576p",Kuraj-TV
+https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Telplus.ru@SD" tvg-name="Telplus" x-labels="Not 24/7" x-quality="360p",Telplus
+https://streaming.astrakhan.ru/telplushd/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Dagestan.ru@SD" tvg-name="Dagestan" x-labels="" x-quality="1080p",Dagestan
+https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="OtkritiymirZdorove.ru@SD" tvg-name="Otkritiy mir. Zdorove" x-labels="" x-quality="576p",Otkritiy mir. Zdorove
+https://v4.proofix.ru/0mir/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="RadostMoya.ru@SD" tvg-name="Radost Moya" x-labels="" x-quality="576p",Radost Moya
+https://radm.mediacdn.ru/cdn/radost/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Afontovo.ru@SD" tvg-name="Afontovo" x-labels="" x-quality="",Afontovo
+https://stream.afontovo.ru/hd.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="NTVHit.ru@SD" tvg-name="NTV-Hit" x-labels="" x-quality="576p",NTV-Hit
+https://cdn.ntv.ru/th_hit/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Kuhnya.ru@SD" tvg-name="Kuhnya" x-labels="" x-quality="576p",Kuhnya
+https://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Ryzhiy.ru@SD" tvg-name="Ryzhiy" x-labels="" x-quality="576i",Ryzhiy
+https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Arsenal.ru@SD" tvg-name="Arsenal" x-labels="" x-quality="576p",Arsenal
+https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="AutoPlus.ru@SD" tvg-name="Auto Plus" x-labels="" x-quality="1080p",Auto Plus
+https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Cinema.ru@SD" tvg-name="Cinema" x-labels="" x-quality="1080p",Cinema
+https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Detskiy.ru@SD" tvg-name="Detskiy" x-labels="" x-quality="576p",Detskiy
+https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Domkino.ru@SD" tvg-name="Dom kino" x-labels="" x-quality="1080p",Dom kino
+https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Multilandia.ru@SD" tvg-name="Multilandia" x-labels="" x-quality="1080p",Multilandia
+https://stream8.cinerama.uz/1440/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="MuzykaPervogo.ru@SD" tvg-name="Muzyka Pervogo" x-labels="" x-quality="1080p",Muzyka Pervogo
+https://stream8.cinerama.uz/1201/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Telecafe.ru@SD" tvg-name="Telecafe" x-labels="" x-quality="1080p",Telecafe
+https://stream8.cinerama.uz/1035/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="vijuPlusSport.ru@SD" tvg-name="viju+ Sport" x-labels="" x-quality="1080p",viju+ Sport
+https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="IndiyskoyeKino.ru@SD" tvg-name="Indiyskoye Kino" x-labels="" x-quality="1080p",Indiyskoye Kino
+https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="KapitanFantastika.ru@SD" tvg-name="Kapitan Fantastika" x-labels="" x-quality="576p",Kapitan Fantastika
+https://stream8.cinerama.uz/1406/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Mir24.ru@SD" tvg-name="Mir 24" x-labels="" x-quality="1080p",Mir 24
+https://stream8.cinerama.uz/1219/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="MMATVcom.ru@SD" tvg-name="MMA-TV.com" x-labels="" x-quality="1080p",MMA-TV.com
+https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="NasheNovoeKino.ru@SD" tvg-name="Nashe Novoe Kino" x-labels="" x-quality="1080p",Nashe Novoe Kino
+https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="NTVLaw.ru@SD" tvg-name="NTV Law" x-labels="" x-quality="576p",NTV Law
+https://cdn.ntv.ru/th_pravo/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Priklyucheniya.ru@SD" tvg-name="Priklyucheniya" x-labels="" x-quality="576p",Priklyucheniya
+https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Tochkaotryva.ru@SD" tvg-name="Tochka otryva" x-labels="" x-quality="576p",Tochka otryva
+https://stream8.cinerama.uz/1031/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Vgostyakhuskazki.ru@SD" tvg-name="V gostyakh u skazki" x-labels="" x-quality="1080p",V gostyakh u skazki
+https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Kinopokaz.ru@SD" tvg-name="Kinopokaz" x-labels="" x-quality="1080p",Kinopokaz
+https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Kinopremyera.ru@SD" tvg-name="Kinopremyera" x-labels="" x-quality="1080p",Kinopremyera
+https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Ohotnikirybolov.ru@SD" tvg-name="Ohotnik i rybolov" x-labels="" x-quality="576i",Ohotnik i rybolov
+https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="RodnoeKino.ru@SD" tvg-name="Rodnoe Kino" x-labels="" x-quality="1080p",Rodnoe Kino
+https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="T24.ru@SD" tvg-name="T24" x-labels="" x-quality="1080p",T24
+https://stream8.cinerama.uz/1037/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ZhivayaPlaneta.ru@SD" tvg-name="Zhivaya Planeta" x-labels="" x-quality="576p",Zhivaya Planeta
+https://stream8.cinerama.uz/1250/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="DomashnieZhivotnye.ru@SD" tvg-name="Domashnie Zhivotnye" x-labels="" x-quality="576p",Domashnie Zhivotnye
+https://stream8.cinerama.uz/1426/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Kinosvidanie.ru@SD" tvg-name="Kinosvidanie" x-labels="" x-quality="1080p",Kinosvidanie
+https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="MuzTV.ru@SD" tvg-name="Muz-TV" x-labels="" x-quality="1080p",Muz-TV
+https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="vijuTV1000action.ru@SD" tvg-name="viju TV1000 action" x-labels="" x-quality="1080p",viju TV1000 action
+https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ZdorovoeTV.ru@SD" tvg-name="Zdorovoe TV" x-labels="" x-quality="576p",Zdorovoe TV
+https://stream8.cinerama.uz/1428/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="365daysTV.ru@SD" tvg-name="365 days TV" x-labels="" x-quality="576p",365 days TV
+https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="vijuTV1000russkoe.ru@SD" tvg-name="viju TV1000 russkoe" x-labels="" x-quality="1080p",viju TV1000 russkoe
+https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Eurasia.ru@SD" tvg-name="Eurasia" x-labels="" x-quality="720p",Eurasia
+https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Mult.ru@SD" tvg-name="Mult" x-labels="" x-quality="576p",Mult
+https://stream8.cinerama.uz/1246/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Zvezda.ru@SD" tvg-name="Zvezda" x-labels="" x-quality="1080p",Zvezda
+https://stream8.cinerama.uz/1050/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Retro.ru@SD" tvg-name="Retro" x-labels="" x-quality="1080p",Retro
+https://stream8.cinerama.uz/1047/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Istoki.ru@SD" tvg-name="Istoki" x-labels="" x-quality="1080p",Istoki
+https://istoki.tv/live/stream1/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Perviyotdel.ru@SD" tvg-name="Perviy otdel" x-labels="" x-quality="1080p",Perviy otdel
+https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ProBusiness.ru@SD" tvg-name="Pro Business" x-labels="" x-quality="720p",Pro Business
+https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Salyam.ru@SD" tvg-name="Salyam" x-labels="" x-quality="576p",Salyam
+https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ShansonTV.ru@SD" tvg-name="Shanson TV" x-labels="Geo-blocked" x-quality="576p",Shanson TV
+https://streaming.thestream.cyou/live/7009.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="TVCentrInternational.ru@SD" tvg-name="TV Centr International" x-labels="" x-quality="576p",TV Centr International
+https://stream8.cinerama.uz/1281/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="RUTV.ru@SD" tvg-name="RU.TV" x-labels="" x-quality="1080p",RU.TV
+https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Pobeda.ru@SD" tvg-name="Pobeda" x-labels="" x-quality="576p",Pobeda
+https://streaming.thestream.cyou/live/43.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" tvg-id="RTVi.ru@SD" tvg-name="RTVi" x-labels="" x-quality="576p",RTVi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://shift03.isp.bg/RTVi/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Eurosport1.fr@Russia" tvg-name="Eurosport 1" x-labels="" x-quality="1080p",Eurosport 1
+https://s7.iptv-24.net/1439/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="GovoritMoskva.ru@SD" tvg-name="Govorit Moskva" x-labels="" x-quality="720p",Govorit Moskva
+https://video.govoritmoskva.ru/rufm/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="AstrahanRuSport.ru@SD" tvg-name="Astrahan.Ru Sport" x-labels="" x-quality="720p",Astrahan.Ru Sport
+https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Eurosport2.fr@Russia" tvg-name="Eurosport 2" x-labels="" x-quality="1080p",Eurosport 2
+https://s7.iptv-24.net/1452/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Carousel.ru@SD" tvg-name="Carousel" x-labels="" x-quality="1080p",Carousel
+https://stream.russian-tv.com/stream?channel=karusel
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="S1.ru@SD" tvg-name="S1" x-labels="Not 24/7" x-quality="1080p",S1
+https://sitv.ru/hls/stv.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="TiJi.ru@SD" tvg-name="TiJi" x-labels="" x-quality="576p",TiJi
+https://stream8.cinerama.uz/1441/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Volleyball.ru@SD" tvg-name="Volleyball" x-labels="" x-quality="1080p",Volleyball
+https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="SamaraGIS.ru@SD" tvg-name="Samara-GIS" x-labels="Not 24/7" x-quality="1080p",Samara-GIS
+https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="RTArabic.ru@SD" tvg-name="RT Arabic" x-labels="Geo-blocked" x-quality="1080p",RT Arabic
+https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Arkhyz24.ru@SD" tvg-name="Arkhyz 24" x-labels="" x-quality="1080p",Arkhyz 24
+https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Mir.ru@SD" tvg-name="Mir" x-labels="" x-quality="1080p",Mir
+https://stream8.cinerama.uz/1218/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Mama.ru@SD" tvg-name="Mama" x-labels="" x-quality="576p",Mama
+https://stream8.cinerama.uz/1244/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Belgorod24.ru@SD" tvg-name="Belgorod 24" x-labels="" x-quality="1080p",Belgorod 24
+https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8
+#EXTINF:-1 group-title="Russia" tvg-country="RU" tvg-id="tv.minidey.ru" tvg-logo="https://minidey.ru/media/images/logo_minidey_tv.png" tvg-name="Министерство Идей",Министерство Идей
+https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Dikij.ru@SD" tvg-name="Dikij" x-labels="" x-quality="576p",Dikij
+https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="TsargradTV.ru@SD" tvg-name="Tsargrad TV" x-labels="Geo-blocked" x-quality="1080p",Tsargrad TV
+https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?e=2070278263&s=is_mLq_kjPYLsOJ4qj85tw&scheme=https
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="vijuNature.ru@SD" tvg-name="viju Nature" x-labels="" x-quality="1080p",viju Nature
+https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="PervyyRespublikanskiy.ru@SD" tvg-name="Pervyy Respublikanskiy" x-labels="" x-quality="576p",Pervyy Respublikanskiy
+https://streaming.televizor-24-tochka.ru/live/27.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="NTV.ru@HD" tvg-name="NTV" x-labels="" x-quality="1080p",NTV
+https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="VmesteRF.ru@SD" tvg-name="Vmeste-RF" x-labels="" x-quality="1080p",Vmeste-RF
+https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="TVBRICSRussian.ru@SD" tvg-name="TV BRICS Russian" x-labels="" x-quality="1080p",TV BRICS Russian
+https://rusbrics.mediacdn.ru/cdn/brics/russian/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="SmileTV.ru@SD" tvg-name="Smile TV" x-labels="" x-quality="720p",Smile TV
+https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="KinoTV.ru@SD" tvg-name="Kino TV" x-labels="" x-quality="576p",Kino TV
+https://vod.tuva.ru/kinotv/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="KlukvaTV.ru@SD" tvg-name="Klukva TV" x-labels="" x-quality="1080p",Klukva TV
+https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="KongressTV.ru@SD" tvg-name="Kongress TV" x-labels="" x-quality="1080p",Kongress TV
+https://live-3.otcnet.ru/congresstv/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Ingushetia.ru@SD" tvg-name="Ingushetia" x-labels="" x-quality="1080p",Ingushetia
+https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="NickJr.ru@SD" tvg-name="Nick Jr." x-labels="" x-quality="576p",Nick Jr.
+https://stream8.cinerama.uz/1501/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="DaVinci.ru@SD" tvg-name="Da Vinci" x-labels="" x-quality="1080p",Da Vinci
+https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="SvoyoTV.ru@SD" tvg-name="Svoyo TV" x-labels="" x-quality="1080p",Svoyo TV
+https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="GulliGirl.ru@SD" tvg-name="Gulli Girl" x-labels="" x-quality="720p",Gulli Girl
+https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="KinoHit.ru@SD" tvg-name="KinoHit" x-labels="" x-quality="1080p",KinoHit
+https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Kavkaz24.ru@SD" tvg-name="Kavkaz 24" x-labels="" x-quality="576p",Kavkaz 24
+https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="RBKTV.ru@SD" tvg-name="RBK-TV" x-labels="" x-quality="576p",RBK-TV
+https://online-video.rbc.ru/spb/rbctv_spb.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Subbota.ru@SD" tvg-name="Subbota!" x-labels="" x-quality="1080p",Subbota!
+https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Channel10.ru@SD" tvg-name="Channel 10" x-labels="" x-quality="576i",Channel 10
+https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Okhotairybalka.ru@SD" tvg-name="Okhota i rybalka" x-labels="" x-quality="1080p",Okhota i rybalka
+https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Doctor.ru@SD" tvg-name="Doctor" x-labels="" x-quality="576i",Doctor
+https://stream8.cinerama.uz/1409/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="U.ru@SD" tvg-name="U" x-labels="" x-quality="720p",U
+https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Russkiyroman.ru@SD" tvg-name="Russkiy roman" x-labels="" x-quality="576p",Russkiy roman
+https://vod.tuva.ru/rusroman/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="TraceSportStars.fr@Russia" tvg-name="Trace Sport Stars" x-labels="" x-quality="720p",Trace Sport Stars
+https://stream8.cinerama.uz/1274/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Zoopark.ru@SD" tvg-name="Zoopark" x-labels="" x-quality="576i",Zoopark
+https://stream8.cinerama.uz/1417/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="GlazamiTurista.ru@SD" tvg-name="Glazami Turista" x-labels="" x-quality="576i",Glazami Turista
+https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ZagorodnayaZhizn.ru@SD" tvg-name="Zagorodnaya Zhizn" x-labels="" x-quality="1080p",Zagorodnaya Zhizn
+https://stream8.cinerama.uz/1044/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="1HDMusicTelevision.ru@SD" tvg-name="1HD Music Television" x-labels="" x-quality="1080p",1HD Music Television
+https://stream8.cinerama.uz/1267/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="https://televizor24tochka.ru/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" tvg-id="Domashniy.ru@SD" tvg-name="Domashniy" x-labels="" x-quality="576p",Domashniy
+#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+https://streaming.televizor-24-tochka.ru/live/17.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="https://televizor24tochka.ru/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" tvg-id="TNT.ru@SD" tvg-name="TNT" x-labels="" x-quality="576p",TNT
+#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+https://streaming.televizor-24-tochka.ru/live/23.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Drive.ru@SD" tvg-name="Drive" x-labels="" x-quality="576i",Drive
+https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Solnce.ru@SD" tvg-name="Solnce" x-labels="" x-quality="576p",Solnce
+https://tv.mediacdn.ru/live/solntse/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Prosveshchenie.ru@SD" tvg-name="Prosveshchenie" x-labels="Geo-blocked" x-quality="540p",Prosveshchenie
+https://cdn-01.bonus-tv.ru/prosveschenie_edge/playlist.m3u8
+#EXTINF:-1 group-title="Russia" tvg-country="RU" tvg-id="Yakutiya24.ru" tvg-logo="https://i.imgur.com/2BAQklm.png" tvg-name="Якутия 24",Якутия 24
+https://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Groznyj.ru@SD" tvg-name="Groznyj" x-labels="" x-quality="720p",Groznyj
+https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Usadba.ru@SD" tvg-name="Usadba" x-labels="" x-quality="576p",Usadba
+https://stream8.cinerama.uz/1427/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="AbazaTV.ru@SD" tvg-name="Abaza TV" x-labels="" x-quality="1080p",Abaza TV
+https://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="RTDocumentary.ru@Russian" tvg-name="RT Documentary" x-labels="" x-quality="1080p",RT Documentary
+https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Samara24.ru@SD" tvg-name="Samara 24" x-labels="" x-quality="1080p",Samara 24
+https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Friday.ru@SD" tvg-name="Friday!" x-labels="" x-quality="576p",Friday!
+https://vod.tuva.ru/friday/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNAKids.ru@HD" tvg-name="ANTENNA Kids" x-labels="" x-quality="",ANTENNA Kids
+https://live.antenna-tv.com/detskoe/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNA80sMovies.ru@HD" tvg-name="ANTENNA 80s Movies" x-labels="" x-quality="",ANTENNA 80s Movies
+https://live.antenna-tv.com/80s/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Prodvizhenie.ru@SD" tvg-name="Prodvizhenie" x-labels="" x-quality="1080p",Prodvizhenie
+https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="UniverTV.ru@SD" tvg-name="Univer TV" x-labels="Not 24/7" x-quality="1080p",Univer TV
+https://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="360News.ru@SD" tvg-name="360° News" x-labels="" x-quality="1080p",360° News
+https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="FONMusic.ru@SD" tvg-name="FON Music" x-labels="" x-quality="576p",FON Music
+https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Simferopol24.ru@SD" tvg-name="Simferopol 24" x-labels="" x-quality="",Simferopol 24
+https://simf.1tvcrimea.ru/simferopol24.m3u8
+#EXTINF:-1 group-title="Russia" tvg-country="RU" tvg-id="Astrakhan24.ru" tvg-logo="https://i.imgur.com/9WcnjQN.png" tvg-name="Астрахан 24",Астрахан 24
+https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="RTBalkan.ru@SD" tvg-name="RT Balkan" x-labels="" x-quality="1080p",RT Balkan
+https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNAAdventure.ru@HD" tvg-name="ANTENNA Adventure" x-labels="" x-quality="",ANTENNA Adventure
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Magnat.ru@SD" tvg-name="Magnat" x-labels="" x-quality="1080p",Magnat
+https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="https://televizor24tochka.ru/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" tvg-id="STS.ru@SD" tvg-name="STS" x-labels="" x-quality="576p",STS
+#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+https://streaming.televizor-24-tochka.ru/live/16.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="NST.ru@SD" tvg-name="NST" x-labels="" x-quality="576p",NST
+https://vod.tuva.ru/nst/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="NTVSledstviyeveli.ru@SD" tvg-name="NTV Sledstviye veli" x-labels="Geo-blocked" x-quality="1080p",NTV Sledstviye veli
+https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="InsaytTV.ru@4K" tvg-name="Insayt TV" x-labels="" x-quality="2160p",Insayt TV
+https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="RadioMir.by@SD" tvg-name="Radio Mir" x-labels="" x-quality="720p",Radio Mir
+https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNAMartialArts.ru@HD" tvg-name="ANTENNA Martial Arts" x-labels="" x-quality="",ANTENNA Martial Arts
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+#EXTINF:-1 group-title="Russia" tvg-chno="18" tvg-country="RU" tvg-id="TelekanalZvezda.ru" tvg-logo="https://i.imgur.com/c0L0ncA.png" tvg-name="Звезда",Звезда
+https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNANewReleases.ru@HD" tvg-name="ANTENNA New Releases" x-labels="" x-quality="",ANTENNA New Releases
+https://live.antenna-tv.com/novinki/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNACrime.ru@HD" tvg-name="ANTENNA Crime" x-labels="" x-quality="",ANTENNA Crime
+https://live.antenna-tv.com/kriminal-film/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNAHollywoodClassics.ru@HD" tvg-name="ANTENNA Hollywood Classics" x-labels="" x-quality="",ANTENNA Hollywood Classics
+https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="TVK.ru@SD" tvg-name="TVK" x-labels="" x-quality="576p",TVK
+https://air.tvk6.ru/tvk24/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Tavriya.ru@SD" tvg-name="Tavriya" x-labels="" x-quality="576p",Tavriya
+https://streaming.televizor-24-tochka.ru/live/24.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Nauka.ru@SD" tvg-name="Nauka" x-labels="" x-quality="576p",Nauka
+https://vod.tuva.ru/nauka2/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer" tvg-id="TV3.ru@SD" tvg-name="ТВ-3 Ⓢ" x-labels="Geo-blocked" x-quality="540p",ТВ-3 Ⓢ
+#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer" tvg-id="OTR.ru@SD" tvg-name="ОТР Ⓢ" x-labels="Geo-blocked" x-quality="450p",ОТР Ⓢ
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer" tvg-id="RENTV.ru@SD" tvg-name="Рен ТВ Ⓢ" x-labels="Geo-blocked" x-quality="540p",Рен ТВ Ⓢ
+#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="RTRPlaneta.ru@Asia" tvg-name="РТР-Планета Ⓢ" x-labels="Geo-blocked" x-quality="720p",РТР-Планета Ⓢ
+https://stream.smotrim.ru/hls/planeta_rtr_asia/playlist.m3u8?entity=channel&id=511&sign=d1fe06cd922b67e412719536998fa43d
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNA2000sMovies.ru@HD" tvg-name="ANTENNA 2000s Movies" x-labels="" x-quality="",ANTENNA 2000s Movies
+https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer" tvg-id="Kuban24.ru@SD" tvg-name="Кубань 24 Ⓞ" x-labels="Geo-blocked" x-quality="",Кубань 24 Ⓞ
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ZaTV.ru@SD" tvg-name="Za! TV" x-labels="" x-quality="576p",Za! TV
+https://streaming.televizor-24-tochka.ru/live/25.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNAWesterns.ru@HD" tvg-name="ANTENNA Westerns" x-labels="" x-quality="",ANTENNA Westerns
+https://live.antenna-tv.com/vesterny/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNAWar.ru@HD" tvg-name="ANTENNA War" x-labels="" x-quality="",ANTENNA War
+https://live.antenna-tv.com/voennye/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ChannelOne.ru@HD" tvg-name="Первый канал" x-labels="" x-quality="720p",Первый канал
+https://stream8.cinerama.uz/1214/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Moymir.ru@SD" tvg-name="Moy mir" x-labels="" x-quality="720p",Moy mir
+https://moymir.ru/hls/onair.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="TNVTatarstan.ru@SD" tvg-name="TNV-Tatarstan" x-labels="" x-quality="720p",TNV-Tatarstan
+https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNAComedy.ru@HD" tvg-name="ANTENNA Comedy" x-labels="" x-quality="",ANTENNA Comedy
+https://live.antenna-tv.com/komedii/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="2x2.ru@SD" tvg-name="2x2" x-labels="" x-quality="576i",2x2
+https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
+#EXTINF:-1 group-title="Russia" tvg-country="RU" tvg-logo="https://cdn-st3.smotrim.ru/vh/pictures/r/371/033/8.png" tvg-name="Вести ФМ",Вести ФМ
+https://stream.smotrim.ru/hls/vesti_fm/playlist.m3u8?entity=channel&id=199&sign=7a04ce47ac48dd9b7ee0a99025656417
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Crimea24.ru@SD" tvg-name="Крым 24" x-labels="" x-quality="576p",Крым 24
+https://streaming.televizor-24-tochka.ru/live/28.m3u8
+#EXTINF:-1 group-title="Russia" tvg-chno="23" tvg-country="RU" tvg-id="RTD.ru" tvg-logo="https://i.imgur.com/v5fpEBo.png" tvg-name="RT Д Русский",RT Д Русский Ⓖ
+https://hls.rt.com/hls/rtdru.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="DocuBox.nl@Russia" tvg-name="DocuBox" x-labels="" x-quality="",DocuBox
+http://194.213.121.1:4321/udp/228.0.0.226:1234
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="FightBox.nl@Rossiya" tvg-name="FightBox" x-labels="" x-quality="",FightBox
+http://194.213.121.1:4321/udp/228.0.0.229:1234
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="6TVGorlovka.ru@SD" tvg-name="6 TV Gorlovka" x-labels="Geo-blocked" x-quality="720p",6 TV Gorlovka
+http://91.214.48.158:4022/udp/224.2.2.4:10000
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="FirstMusicChannelRussia.by@SD" tvg-name="First Music Channel Russia" x-labels="" x-quality="576p",First Music Channel Russia
+http://rtmp.one.by:2200
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Lugansk24.ua@SD" tvg-name="Lugansk 24" x-labels="" x-quality="576p",Lugansk 24
+https://streaming.televizor-24-tochka.ru/live/29.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Home4K.ru@SD" tvg-name="Home 4K" x-labels="" x-quality="",Home 4K
+http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="FirstMusicChannel.by@SD" tvg-name="First Music Channel" x-labels="" x-quality="720p",First Music Channel
+http://hz1.teleport.cc/HLS/HD.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Volga.ru@SD" tvg-name="Volga" x-labels="" x-quality="",Volga
+http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" tvg-id="RTGint.ru@SD" tvg-name="RTG int." x-labels="" x-quality="",RTG int.
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://213.91.179.28:8000/play/a0bw
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNAAmoral.ru@HD" tvg-name="ANTENNA Amoral" x-labels="" x-quality="",ANTENNA Amoral
+https://live.antenna-tv.com/amoral/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="TV1000RussianKinoGlobal.ru@SD" tvg-name="TV1000 Russian Kino Global" x-labels="" x-quality="",TV1000 Russian Kino Global
+http://213.91.179.28:8000/play/a0bx
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="SuperGeroi.ru@SD" tvg-name="SuperGeroi" x-labels="" x-quality="576p",SuperGeroi
+http://109.94.1.3:8080/132/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="TvoyeTVYumor.ru@SD" tvg-name="Tvoye TV Yumor" x-labels="" x-quality="1080p",Tvoye TV Yumor
+http://tvoetv.space:8080/tvoetv_humor/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ART.ru@SD" tvg-name="ART" x-labels="" x-quality="576p",ART
+http://185.23.80.23:8080/ART/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="MatchPremier.ru@SD" tvg-name="Match! Premier" x-labels="" x-quality="576p",Match! Premier
+http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="555.ru@SD" tvg-name="555" x-labels="" x-quality="720p",555
+http://trk555.tv:8888/live
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Oplot2.ru@SD" tvg-name="Oplot 2" x-labels="Geo-blocked" x-quality="720p",Oplot 2
+http://91.224.16.9:7779/Oplot_2/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="TvoeTV.ru@SD" tvg-name="Tvoe TV" x-labels="" x-quality="1080p",Tvoe TV
+http://tvoetv.space:8080/tvoetv/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNAMafiaGangsters.ru@HD" tvg-name="ANTENNA Mafia & Gangsters" x-labels="" x-quality="",ANTENNA Mafia & Gangsters
+https://live.antenna-tv.com/mafiya/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Nano.ru@HD" tvg-name="Nano" x-labels="" x-quality="1080p",Nano
+http://185.23.80.23:8080/NANO_HD/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="TVPRO.ru@SD" tvg-name="TV PRO" x-labels="" x-quality="",TV PRO
+http://rtmp.tvpro-online.ru/hls/ch1.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="MatchUltra.ru@4K" tvg-name="Match! Ultra" x-labels="" x-quality="576p",Match! Ultra
+http://45.132.87.69:8080/match/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="vijuTV1000.ru@SD" tvg-name="viju TV1000" x-labels="" x-quality="576p",viju TV1000
+http://185.121.1.163:8083/TV1000/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Kinosemja.ru@SD" tvg-name="Kinosemja" x-labels="" x-quality="576p",Kinosemja
+http://185.121.1.163:8083/Kinosemya/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Muzhskoekino.ru@SD" tvg-name="Muzhskoe kino" x-labels="" x-quality="576p",Muzhskoe kino
+http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Avto24.ru@SD" tvg-name="Avto24" x-labels="" x-quality="576p",Avto24
+http://185.121.1.163:8083/Avto24/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Bollywood.ru@HD" tvg-name="Bollywood" x-labels="" x-quality="1080p",Bollywood
+http://185.121.1.163:8083/Bollywood/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Kineko.ru@SD" tvg-name="Kineko" x-labels="" x-quality="576p",Kineko
+http://185.121.1.163:8083/Kineko/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Kinoman.ru@SD" tvg-name="Kinoman" x-labels="" x-quality="576p",Kinoman
+http://185.121.1.163:8083/Kinoman/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Tonus.ru@SD" tvg-name="Tonus" x-labels="" x-quality="576p",Tonus
+http://194.143.148.28:8080/Mir24/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="BRIDGE.ru@SD" tvg-name="BRIDGE" x-labels="" x-quality="576p",BRIDGE
+http://178.134.1.158:8081/BRIDGE/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="AISTTV.ru@SD" tvg-name="AIST TV" x-labels="" x-quality="576p",AIST TV
+http://194.143.148.28:8080/Aist/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Kinomix.ru@SD" tvg-name="Kinomix" x-labels="" x-quality="576p",Kinomix
+http://185.121.1.163:8083/Kinomiks/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="MTVVolgograd.ru@SD" tvg-name="MTV Volgograd" x-labels="Not 24/7" x-quality="720p",MTV Volgograd
+http://hls.volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="DanceHits80.ru@SD" tvg-name="DanceHits80" x-labels="" x-quality="",DanceHits80
+http://dancehits80.denvs.ru:8080/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="TKR.ru@SD" tvg-name="TKR" x-labels="Not 24/7" x-quality="1080p",TKR
+http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 Edg/154.0.0.0" tvg-id="Channel8International.ru@SD" tvg-name="Channel 8 International" x-labels="Geo-blocked" x-quality="576p",Channel 8 International
+#EXTVLCOPT:http-referrer=http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 Edg/154.0.0.0
+http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="RedLine.ru@SD" tvg-name="Red Line" x-labels="" x-quality="480p",Red Line
+http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Izvestia.ru@SD" tvg-name="Izvestia" x-labels="" x-quality="1080p",Izvestia
+http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Channel4.ru@SD" tvg-name="Channel 4" x-labels="" x-quality="576p",Channel 4
+http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="GuberniaSamara.ru@SD" tvg-name="Gubernia Samara" x-labels="" x-quality="576p",Gubernia Samara
+http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="CartoonClassics.ru@SD" tvg-name="Cartoon Classics" x-labels="" x-quality="",Cartoon Classics
+http://88.218.242.237:8001/Cartoon_Classics
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="KrikTV.ru@SD" tvg-name="Krik-TV" x-labels="" x-quality="1080p",Krik-TV
+http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="MosfilmGoldCollection.ru@SD" tvg-name="Mosfilm Gold Collection" x-labels="" x-quality="576p",Mosfilm Gold Collection
+http://185.121.1.163:8083/Mosfilm/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Aris24.ru@SD" tvg-name="Aris 24" x-labels="Not 24/7" x-quality="720p",Aris 24
+http://serv25.vintera.tv:8081/test/aris/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="SochiLive.ru@HD" tvg-name="Sochi Live" x-labels="Not 24/7" x-quality="720p",Sochi Live
+http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Sochi24.ru@SD" tvg-name="Sochi24" x-labels="" x-quality="720p",Sochi24
+http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="red.ru@HD" tvg-name=".red" x-labels="" x-quality="1080p",.red
+http://178.134.1.158:8081/red/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Vkus.ru@SD" tvg-name="Vkus" x-labels="" x-quality="576p",Vkus
+http://178.134.1.158:8081/vkus/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Channel16.ru@SD" tvg-name="Channel-16" x-labels="Not 24/7" x-quality="406p",Channel-16
+http://serv25.vintera.tv:8081/test/k16/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="A2.ru@SD" tvg-name="A2" x-labels="" x-quality="576p",A2
+http://58.147.140.106:8000/play/a0jj/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Kinouzhas.ru@SD" tvg-name="Kinouzhas" x-labels="" x-quality="576p",Kinouzhas
+http://185.121.1.163:8083/Kinouzhas/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="OSN.ru@SD" tvg-name="OSN" x-labels="" x-quality="1080p",OSN
+http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ZvezdaPlus.ru@HD" tvg-name="Zvezda Plus" x-labels="" x-quality="1080p",Zvezda Plus
+http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ShchyolkovskoeTV.ru@SD" tvg-name="Shchyolkovskoe TV" x-labels="Not 24/7" x-quality="576p",Shchyolkovskoe TV
+http://stream0.tv41.ru/live.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNAFamily.ru@HD" tvg-name="ANTENNA Family" x-labels="" x-quality="",ANTENNA Family
+https://live.antenna-tv.com/dlya-semi/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Tooku.ru@SD" tvg-name="Tooku" x-labels="" x-quality="1080p",Tooku
+http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="BRIDGERock.ru@SD" tvg-name="BRIDGE Rock" x-labels="" x-quality="576p",BRIDGE Rock
+http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
+#EXTINF:-1 group-title="Russia" tvg-country="RU" tvg-id="Vetta24.ru" tvg-logo="https://i.imgur.com/zKH1b5k.png" tvg-name="Ветта 24",Ветта 24
+http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="FashionTV.ru@SD" tvg-name="FashionTV" x-labels="" x-quality="1080p",FashionTV
+http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
+#EXTINF:-1 group-title="Russia" tvg-country="RU" tvg-id="MirBelogorya.ru" tvg-logo="https://i.imgur.com/CCNAg7R.png" tvg-name="Мир Белогорья",Мир Белогорья
+http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="ANTENNADisasterMovies.ru@HD" tvg-name="ANTENNA Disaster Movies" x-labels="" x-quality="",ANTENNA Disaster Movies
+https://live.antenna-tv.com/katastrofy/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="TV21.ru@SD" tvg-name="TV 21" x-labels="" x-quality="576p",TV 21
+http://178.134.1.158:8081/TVXXI/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="YaPervyy.ru@HD" tvg-name="YaPervyy" x-labels="" x-quality="1080p",YaPervyy
+https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Tamyr.ru@SD" tvg-name="Tamyr" x-labels="" x-quality="",Tamyr
+https://bstonline.mediacdn.ru/cdn/tamyr/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Soyuzny.ru@SD" tvg-name="Soyuzny" x-labels="" x-quality="576p",Soyuzny
+https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="OsetiyaIryston.ru@SD" tvg-name="Osetiya-Iryston" x-labels="" x-quality="1080p",Osetiya-Iryston
+https://osir.mediacdn.ru/cdn/osetia/playlist.m3u8
+#EXTINF:-1 group-title="Russia" tvg-id="A1.ru@SD" tvg-logo="https://i.imgur.com/2pAHdAi.png" tvg-name="A1 (576p)",A1 (576p)
+http://58.147.140.106:8000/play/a0ji/index.m3u8
+#EXTINF:-1 group-title="Russia" http-referrer="" http-user-agent="" tvg-id="Leomax24.ru@SD" tvg-name="Leomax 24" x-labels="" x-quality="1080p",Leomax 24
+https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8

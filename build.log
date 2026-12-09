@@ -1,0 +1,136 @@
+[1/7] Fetched 5825 entries from 13 sources
+[2/7] Classified 5825 entries
+       Removed 3 NSFW channels
+[3/7] Pre-scored 5800 entries
+[4/7] Deduped to 3864 channels (861 fallback URLs)
+[5/7] Health-checked: 2879 strict, 2879 relaxed, 863 dead
+[6/7] Wrote outputs: 2879 verified, 122 candidates
+[7/7] Reports generated
+{
+  "built_at_utc": "2026-12-09T17:45:31.504270+00:00",
+  "stats": {
+    "sources_total": 13,
+    "sources_ok": 7,
+    "sources_failed": 0,
+    "entries_fetched_raw": 5800,
+    "entries_after_dedupe": 3864,
+    "entries_strict": 2879,
+    "entries_verified": 2879,
+    "entries_relaxed": 2879,
+    "entries_dead": 863,
+    "entries_candidates": 122,
+    "entries_private": 0,
+    "entries_graced": 0,
+    "entries_dropped_after_fails": 0,
+    "entries_home_promoted": 0,
+    "entries_home_demoted": 0,
+    "entries_region_gated": 235,
+    "total_fallback_urls": 861,
+    "verified_by_country": {
+      "az": 32,
+      "en": 1999,
+      "other": 366,
+      "ru": 338,
+      "tr": 144
+    }
+  },
+  "source_report": [
+    {
+      "source": "az-curated",
+      "url": "config/az-curated.m3u",
+      "ok": true,
+      "count": 15,
+      "skipped_non_stream": 0,
+      "attempts": 1,
+      "elapsed_ms": 0,
+      "error": ""
+    },
+    {
+      "source": "free-tv",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+      "ok": true,
+      "count": 163,
+      "skipped_non_stream": 6,
+      "attempts": 1,
+      "elapsed_ms": 440,
+      "error": ""
+    },
+    {
+      "source": "iptv-org-api",
+      "url": "https://iptv-org.github.io/api",
+      "ok": true,
+      "count": 1449,
+      "skipped_non_stream": 0,
+      "attempts": 1,
+      "elapsed_ms": 1659,
+      "error": ""
+    },
+    {
+      "source": "iptv-org-category-movies",
+      "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
+      "ok": true,
+      "count": 739,
+      "skipped_non_stream": 0,
+      "attempts": 1,
+      "elapsed_ms": 240,
+      "error": ""
+    },
+    {
+      "source": "iptv-org-category-sport",
+      "url": "https://iptv-org.github.io/iptv/categories/sports.m3u",
+      "ok": true,
+      "count": 510,
+      "skipped_non_stream": 1,
+      "attempts": 1,
+      "elapsed_ms": 77,
+      "error": ""
+    },
+    {
+      "source": "iptv-org-language-eng",
+      "url": "https://iptv-org.github.io/iptv/languages/eng.m3u",
+      "ok": true,
+      "count": 2949,
+      "skipped_non_stream": 1,
+      "attempts": 1,
+      "elapsed_ms": 300,
+      "error": ""
+    },
+    {
+      "source": "private-local",
+      "url": "config/private.m3u",
+      "ok": true,
+      "count": 0,
+      "skipped_non_stream": 0,
+      "attempts": 0,
+      "elapsed_ms": 0,
+      "error": ""
+    }
+  ],
+  "history": {
+    "enabled": true,
+    "graced": 0,
+    "dropped_after_fails": 0,
+    "previous_url": "https://emahmudov.github.io/iptv-stack/state/history.json",
+    "previous_status": "previous history unavailable or invalid (HTTP Error 404: Not Found); started empty",
+    "channels_tracked": 3864,
+    "grace_expired": 0,
+    "grace_blocked_by_home": 0,
+    "dropped_blocked_or_private": 0
+  },
+  "home_verification": {
+    "enabled": false,
+    "matched": 0,
+    "promoted": 0,
+    "demoted": 0,
+    "switched": 0,
+    "status": "disabled"
+  },
+  "safety": {
+    "previous_check": "previous report has no comparable stats.entries_verified",
+    "previous_verified_total": null,
+    "required_source_check": "compared 0 required source(s)",
+    "country_check": "skipped: previous report has no stats.verified_by_country",
+    "refusal_reasons": []
+  }
+}
+Portal: /home/runner/work/iptv-stack/iptv-stack/dist/portal/index.html

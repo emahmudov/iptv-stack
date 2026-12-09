@@ -1,0 +1,21 @@
+#EXTM3U x-tvg-url="" x-playlist-name="Home re-check targets"
+#EXTINF:-1 group-title="" http-referrer="" http-user-agent="" tvg-id="ARBGunesh.az@HD" tvg-name="ARB Gunesh" x-labels="Geo-blocked" x-quality="",ARB Gunesh
+http://185.118.50.218/arbgunesh/video.m3u8
+#EXTINF:-1 group-title="news" http-referrer="" http-user-agent="" tvg-id="CBC.az@HD" tvg-name="CBC" x-labels="Geo-blocked" x-quality="",CBC
+http://185.118.50.218/cbc/video.m3u8
+#EXTINF:-1 group-title="" http-referrer="" http-user-agent="" tvg-id="DigiNetCinema.az@SD" tvg-name="DigiNet Cinema" x-labels="Geo-blocked" x-quality="",DigiNet Cinema
+https://a8.radyotelekom.com.tr:3276/stream/play.m3u8
+#EXTINF:-1 group-title="" http-referrer="" http-user-agent="" tvg-id="GunAZTV.az@SD" tvg-name="GunAZ TV" x-labels="" x-quality="",GunAZ TV
+https://tv.gunaz.tv/hls/live.m3u8
+#EXTINF:-1 group-title="music" http-referrer="" http-user-agent="" tvg-id="KNMusicTV.az@SD" tvg-name="KN Music TV" x-labels="" x-quality="1080p",KN Music TV
+https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="music" http-referrer="" http-user-agent="" tvg-id="KNMusicTV.az@SD" tvg-name="KN Music TV" x-labels="" x-quality="",KN Music TV
+https://cdn4.yayin.com.tr/kntv/video.m3u8
+#EXTINF:-1 group-title="" http-referrer="" http-user-agent="" tvg-id="KonulTV.az@SD" tvg-name="Konul TV" x-labels="" x-quality="",Konul TV
+http://cdn-konultvazerbaijan.yayin.com.tr/konultvazerbaijan/konultvazerbaijan/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="" http-referrer="" http-user-agent="" tvg-id="RadioTMBTV.az@HD" tvg-name="Radio TMB TV" x-labels="Geo-blocked" x-quality="",Radio TMB TV
+http://185.118.50.218/tmbaz/video.m3u8
+#EXTINF:-1 group-title="general" http-referrer="" http-user-agent="" tvg-id="RealTV.az@SD" tvg-name="Real TV" x-labels="Geo-blocked" x-quality="",Real TV
+http://185.118.50.218/realtv/video.m3u8
+#EXTINF:-1 group-title="Azerbaijan" tvg-country="AZ" tvg-id="XezerXeber.az" tvg-logo="https://i.imgur.com/AuB8bnq.png" tvg-name="Xəzər Xəbər",Xəzər Xəbər
+https://www.xezerxeber.az/stream/index.m3u8

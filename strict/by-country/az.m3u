@@ -1,0 +1,68 @@
+#EXTM3U x-tvg-url="" x-playlist-name="Custom Auto IPTV (Strict) - Azerbaijan"
+#EXTINF:-1 group-title="Azerbaijan" http-referrer="https://www.xezerxeber.az/" tvg-id="XezerTV.az" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/05/Xazar_TV_Logo.png" tvg-name="Xəzər TV",Xəzər TV
+#EXTVLCOPT:http-referrer=https://www.xezerxeber.az/
+https://xezer.tvstream.az/hls/stream/index.m3u8
+#EXTINF:-1 group-title="Azerbaijan" tvg-id="BakuTV.az" tvg-logo="https://i.imgur.com/r4FzxSg.png" tvg-name="Baku TV",Baku TV
+https://rtmp.baku.tv/hls/bakutv.m3u8
+#EXTINF:-1 group-title="Azerbaijan" tvg-id="AzadTV.az" tvg-logo="https://i.imgur.com/rDYSoRL.png" tvg-name="Azad TV (ATV)",Azad TV (ATV)
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:-1 group-title="Azerbaijan" tvg-id="KanalS.az" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Kanal%20S.png" tvg-name="Kanal S",Kanal S
+https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
+#EXTINF:-1 group-title="Azerbaijan" http-referrer="https://cdn.maksnet.tv/em/cubesanewz-secure/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36" tvg-id="AnewZTV.az" tvg-logo="https://i.imgur.com/Lwgdbuu.png" tvg-name="AnewZ",AnewZ
+#EXTVLCOPT:http-referrer=https://cdn.maksnet.tv/em/cubesanewz-secure/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://edge-rs-01.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure.smil/playlist.m3u8
+#EXTINF:-1 group-title="Azerbaijan" tvg-id="SpaceTV.az" tvg-logo="https://i.imgur.com/ufvVQJH.png" tvg-name="Space TV",Space TV
+https://operativmm.az/tvs/space/stream8/index.m3u8
+#EXTINF:-1 group-title="Azerbaijan" tvg-id="ARB24.az" tvg-logo="https://i.imgur.com/mtvIFyq.png" tvg-name="ARB 24",ARB 24
+https://operativmm.az/tvs/arb24/stream/index.m3u8
+#EXTINF:-1 group-title="Azerbaijan" tvg-id="MedeniyyetTV.az" tvg-logo="https://i.imgur.com/PlvaDIa.png" tvg-name="Mədəniyyət TV",Mədəniyyət TV
+https://str.yodacdn.net/medeniyyettele/index.m3u8
+#EXTINF:-1 group-title="Azerbaijan" tvg-id="AzTV.az" tvg-logo="https://i.imgur.com/snBMMeH.png" tvg-name="AzTV",AzTV
+https://str.yodacdn.net/azertv/index.m3u8
+#EXTINF:-1 group-title="Azerbaijan" tvg-id="ELTV.az" tvg-logo="https://i.imgur.com/tTlokZ2.png" tvg-name="EL TV",EL TV
+https://live.eltv.az/live/eltv/playlist.m3u8
+#EXTINF:-1 group-title="Azerbaijan" tvg-id="DunyaTV.az" tvg-logo="" tvg-name="Dünya TV",Dünya TV
+https://stream.dunyatv.az/live/dunyatv.m3u8
+#EXTINF:-1 group-title="Azerbaijan" tvg-id="KapazTV.az" tvg-logo="https://upload.wikimedia.org/wikipedia/az/thumb/3/3e/K%C9%99p%C9%99z_TV_%282019-h.h.%29.png/500px-K%C9%99p%C9%99z_TV_%282019-h.h.%29.png" tvg-name="Kəpəz TV",Kəpəz TV
+http://85.132.78.122:8050/hls/stream/index.m3u8
+#EXTINF:-1 group-title="Azerbaijan" tvg-id="APATv.az" tvg-logo="https://i.imgur.com/2CSW4V4.png" tvg-name="APA TV" x-labels="Not 24/7",APA TV
+http://stream.apa.tv/apastream/index.m3u8
+#EXTINF:-1 group-title="Azerbaijan" http-referrer="" http-user-agent="" tvg-id="ShowPlusTV.az@SD" tvg-name="Show Plus TV" x-labels="" x-quality="",Show Plus TV
+https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:-1 group-title="Azerbaijan" http-referrer="" http-user-agent="" tvg-id="AzstarTV.az@HD" tvg-name="Azstar TV" x-labels="" x-quality="",Azstar TV
+https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8
+#EXTINF:-1 group-title="Azerbaijan" http-referrer="" http-user-agent="" tvg-id="ZahraTV.az@SD" tvg-name="Zahra TV" x-labels="" x-quality="",Zahra TV
+https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8
+#EXTINF:-1 group-title="Azerbaijan" http-referrer="" http-user-agent="" tvg-id="AyazTV.az@SD" tvg-name="Ayaz TV" x-labels="" x-quality="",Ayaz TV
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8
+#EXTINF:-1 group-title="Azerbaijan" http-referrer="" http-user-agent="" tvg-id="UlduzMusicAZ.az@SD" tvg-name="Ulduz Music AZ" x-labels="" x-quality="",Ulduz Music AZ
+https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8
+#EXTINF:-1 group-title="Azerbaijan" http-referrer="" http-user-agent="" tvg-id="BalacanTV.az@SD" tvg-name="Balacan TV" x-labels="" x-quality="",Balacan TV
+https://v2.catcast.tv/content/50634/seg-25745099-v1-a1/index.m3u8
+#EXTINF:-1 group-title="Azerbaijan" http-referrer="" http-user-agent="" tvg-id="NowMusicAZ.az@SD" tvg-name="Now Music AZ" x-labels="" x-quality="",Now Music AZ
+https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8
+#EXTINF:-1 group-title="Azerbaijan" http-referrer="" http-user-agent="" tvg-id="Kanal65Music.az@SD" tvg-name="Kanal 65 Music" x-labels="" x-quality="",Kanal 65 Music
+https://v2.catcast.tv/content/47437/seg-25409996-v1-a1/index.m3u8
+#EXTINF:-1 group-title="Azerbaijan" http-referrer="" http-user-agent="" tvg-id="VilayetTV.az@SD" tvg-name="Vilayet TV" x-labels="" x-quality="",Vilayet TV
+https://nl.livekadeh.com/hls2/vilayet.m3u8
+#EXTINF:-1 group-title="Azerbaijan" http-referrer="" http-user-agent="" tvg-id="MusicAzerbaijan.az@SD" tvg-name="Music Azerbaijan" x-labels="" x-quality="",Music Azerbaijan
+https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
+#EXTINF:-1 group-title="Azerbaijan" http-referrer="" http-user-agent="" tvg-id="SonUmidTV.az@SD" tvg-name="Son Umid TV" x-labels="" x-quality="",Son Umid TV
+https://cdn-sonumidtv.yayin.com.tr/sonumidtv/sonumidtv/chunklist.m3u8
+#EXTINF:-1 group-title="Azerbaijan" http-referrer="" http-user-agent="" tvg-id="ShirvanTV.az@SD" tvg-name="Shirvan TV" x-labels="" x-quality="",Shirvan TV
+https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8
+#EXTINF:-1 group-title="Azerbaijan" http-referrer="" http-user-agent="" tvg-id="FTV.az@SD" tvg-name="FTV" x-labels="" x-quality="",FTV
+https://stream.ftv.az/live/ftv.m3u8
+#EXTINF:-1 group-title="Azerbaijan" http-referrer="" http-user-agent="" tvg-id="TV1.az@SD" tvg-name="TV 1" x-labels="" x-quality="",TV 1
+https://telecast.srthub.net/hls/20850e6a-19a8-df31-6690-7e8af2cdf531/streams/v3/play.m3u8
+#EXTINF:-1 group-title="Azerbaijan" http-referrer="" http-user-agent="" tvg-id="SesTV.az@SD" tvg-name="Ses TV" x-labels="Geo-blocked" x-quality="",Ses TV
+http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8
+#EXTINF:-1 group-title="Azerbaijan" http-referrer="" http-user-agent="" tvg-id="VostokTV.az@SD" tvg-name="Vostok TV" x-labels="Geo-blocked" x-quality="",Vostok TV
+http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
+#EXTINF:-1 group-title="Azerbaijan" tvg-country="AZ" tvg-id="AzStarTV.ca" tvg-logo="https://i.imgur.com/di3XX5L.png" tvg-name="AzStarTV",AzStarTV
+http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
+#EXTINF:-1 group-title="Azerbaijan" tvg-id="CBCSport.az" tvg-logo="https://i.imgur.com/3mEdjuq.png" tvg-name="CBC Sport",CBC Sport
+https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
+#EXTINF:-1 group-title="Azerbaijan" tvg-id="IctimaiTV.az" tvg-logo="https://i.imgur.com/HzY4VMo.png" tvg-name="İctimai TV",İctimai TV
+https://live.itv.az/itv.m3u8
