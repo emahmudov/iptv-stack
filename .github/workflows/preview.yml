@@ -1,0 +1,74 @@
+name: Preview Build (no deploy)
+
+# Builds every non-main branch with the real runner and publishes dist/ to the
+# orphan branch `preview-dist` so a new pipeline can be compared with the live
+# playlist before it is merged. Never deploys GitHub Pages.
+
+on:
+  workflow_dispatch:
+  push:
+    branches-ignore:
+      - main
+      - preview-dist
+      - home-results
+
+permissions:
+  contents: write
+
+concurrency:
+  group: preview-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Unit tests
+        run: python -m unittest discover -s tests
+
+      - name: Build (no deploy)
+        id: build
+        run: |
+          set +e
+          ./scripts/build.sh 2>&1 | tee build.log
+          echo "exit_code=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+
+      - name: Publish dist to preview-dist branch
+        if: always()
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BUILD_EXIT: ${{ steps.build.outputs.exit_code }}
+        run: |
+          set -x
+          OUT="$RUNNER_TEMP/preview"
+          rm -rf "$OUT" && mkdir -p "$OUT"
+          if [ -d dist ]; then cp -R dist/. "$OUT/"; fi
+          cp build.log "$OUT/build.log" 2>/dev/null || echo "no build.log" > "$OUT/build.log"
+          echo "build_exit=${BUILD_EXIT} sha=${GITHUB_SHA} ref=${GITHUB_REF_NAME}" > "$OUT/preview-info.txt"
+          ls -la "$OUT" | head -30
+          cd "$OUT"
+          git init -q
+          git checkout -q -b preview-dist
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Preview of ${GITHUB_SHA::7} from ${GITHUB_REF_NAME} (build exit ${BUILD_EXIT})"
+          git remote add origin "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git push -f origin preview-dist
+
+      - name: Summary
+        if: always()
+        run: |
+          echo "### Preview build (exit ${{ steps.build.outputs.exit_code }})" >> "$GITHUB_STEP_SUMMARY"
+          echo '```json' >> "$GITHUB_STEP_SUMMARY"
+          python3 -c "import json; d=json.load(open('dist/build-report.json')); print(json.dumps({k: d.get(k) for k in ('stats', 'safety') if k in d}, indent=2))" >> "$GITHUB_STEP_SUMMARY" || true
+          echo '```' >> "$GITHUB_STEP_SUMMARY"

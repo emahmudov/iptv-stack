@@ -9,11 +9,12 @@
     "workers": 50,
     "retries": 2,
     "retry_sleep_seconds": 0.5,
-    "max_fallbacks": 3
+    "max_fallbacks": 3,
+    "region_gated_hosts": ["jmp2.uk"]
   },
   "tiers": {
-    "strict_min_level": 2,
-    "relaxed_min_level": 1
+    "verified_min_level": 3,
+    "candidate_min_level": 1
   },
   "channel_selection": {
     "prefer_https": true,
@@ -25,59 +26,218 @@
       {
         "id": "az",
         "title": "Azerbaijan",
-        "source_tags": ["az"],
-        "tvg_id_suffixes": [".az"],
-        "keywords": ["aztv", "az tv", "ictimai", "ictimai tv", "itv.az", "xezar", "xazar", "arb 24", "arb gunes", "arb tv", "real tv", "medeniyyet", "idman", "space tv", "baku tv", "cbc sport", "azerbaijan", "азербайджан", "идман", "мədəniyyət", "kapaz", "kanal s"],
-        "tlds": [".az"]
+        "source_tags": [
+          "az"
+        ],
+        "tvg_id_suffixes": [
+          ".az"
+        ],
+        "keywords": [
+          "aztv",
+          "az tv",
+          "ictimai",
+          "ictimai tv",
+          "itv.az",
+          "xezar",
+          "xazar",
+          "arb 24",
+          "arb gunes",
+          "arb tv",
+          "real tv",
+          "medeniyyet",
+          "idman",
+          "space tv",
+          "baku tv",
+          "cbc sport",
+          "azerbaijan",
+          "азербайджан",
+          "идман",
+          "мədəniyyət",
+          "kapaz",
+          "kanal s"
+        ],
+        "tlds": [
+          ".az"
+        ]
       },
       {
         "id": "tr",
         "title": "Turkey",
-        "source_tags": ["tr"],
-        "tvg_id_suffixes": [".tr"],
-        "keywords": ["turkiye", "turkish", "kanal d", "trt", "star tv", "show tv", "atv"],
-        "tlds": [".tr"]
+        "source_tags": [
+          "tr"
+        ],
+        "tvg_id_suffixes": [
+          ".tr"
+        ],
+        "keywords": [
+          "turkiye",
+          "turkish",
+          "kanal d",
+          "trt",
+          "star tv",
+          "show tv",
+          "atv"
+        ],
+        "tlds": [
+          ".tr"
+        ]
       },
       {
         "id": "ru",
         "title": "Russia",
-        "source_tags": ["ru"],
-        "tvg_id_suffixes": [".ru"],
-        "keywords": ["rossiya", "russia", "perviy", "перв", "россия", "нтв", "твц", "рентв"],
-        "tlds": [".ru"]
+        "source_tags": [
+          "ru"
+        ],
+        "tvg_id_suffixes": [
+          ".ru"
+        ],
+        "keywords": [
+          "rossiya",
+          "russia",
+          "perviy",
+          "перв",
+          "россия",
+          "нтв",
+          "твц",
+          "рентв"
+        ],
+        "tlds": [
+          ".ru"
+        ]
       },
       {
         "id": "en",
         "title": "English",
-        "source_tags": ["en", "eng"],
-        "tvg_id_suffixes": [".uk", ".us", ".gb"],
-        "keywords": ["english", "uk", "usa", "cnn", "bbc", "fox", "sky"],
-        "tlds": [".uk", ".us"]
+        "source_tags": [
+          "en",
+          "eng"
+        ],
+        "tvg_id_suffixes": [
+          ".uk",
+          ".us",
+          ".gb"
+        ],
+        "keywords": [
+          "english",
+          "uk",
+          "usa",
+          "cnn",
+          "bbc",
+          "fox",
+          "sky"
+        ],
+        "tlds": [
+          ".uk",
+          ".us"
+        ]
       }
     ],
     "categories": [
       {
         "id": "sport",
         "title": "Sport",
-        "source_tags": ["sport"],
-        "keywords": ["sport", "football", "soccer", "uefa", "fifa", "boxing", "mma", "basket", "tennis", "motogp", "formula", "setanta", "eurosport", "bein", "match tv", "espn"]
+        "source_tags": [
+          "sport"
+        ],
+        "keywords": [
+          "sport",
+          "football",
+          "soccer",
+          "uefa",
+          "fifa",
+          "boxing",
+          "mma",
+          "basket",
+          "tennis",
+          "motogp",
+          "formula",
+          "setanta",
+          "eurosport",
+          "bein",
+          "match tv",
+          "espn"
+        ]
       },
       {
         "id": "cinema",
         "title": "Cinema",
-        "source_tags": ["cinema", "movies"],
-        "keywords": ["movie", "cinema", "film", "kino", "series", "serial", "hbo", "paramount", "warner", "pixar"]
+        "source_tags": [
+          "cinema",
+          "movies"
+        ],
+        "keywords": [
+          "movie",
+          "cinema",
+          "film",
+          "kino",
+          "series",
+          "serial",
+          "hbo",
+          "paramount",
+          "warner",
+          "pixar"
+        ]
       },
       {
         "id": "news",
         "title": "News",
-        "keywords": ["news", "xabar", "xeber", "haber", "inform", "инфо", "новости"]
+        "keywords": [
+          "news",
+          "xabar",
+          "xeber",
+          "haber",
+          "inform",
+          "инфо",
+          "новости"
+        ]
       },
       {
         "id": "kids",
         "title": "Kids",
-        "keywords": ["kids", "cartoon", "cocuk", "дети", "мульт", "disney", "nick"]
+        "keywords": [
+          "kids",
+          "cartoon",
+          "cocuk",
+          "дети",
+          "мульт",
+          "disney",
+          "nick"
+        ]
       }
     ]
+  },
+  "tvg_country_map": {
+    "az": "az",
+    "tr": "tr",
+    "ru": "ru",
+    "us": "en",
+    "uk": "en",
+    "gb": "en",
+    "ca": "en",
+    "au": "en",
+    "ie": "en",
+    "nz": "en"
+  },
+  "safety": {
+    "min_verified_total": 300,
+    "previous_report_url": "https://emahmudov.github.io/iptv-stack/build-report.json",
+    "min_ratio_vs_previous": 0.6,
+    "min_required_source_ratio_vs_previous": 0.5,
+    "guarded_countries": ["az", "tr", "ru", "en"],
+    "min_country_ratio_vs_previous": 0.5,
+    "country_guard_min_previous": 20
+  },
+  "history": {
+    "enabled": true,
+    "previous_url": "https://emahmudov.github.io/iptv-stack/state/history.json",
+    "keep_runs": 8,
+    "grace_hours": 24,
+    "max_consecutive_fails": 3
+  },
+  "home_verification": {
+    "enabled": false,
+    "url": "https://raw.githubusercontent.com/emahmudov/iptv-stack/home-results/home-verified.json",
+    "max_age_hours": 12,
+    "recheck_dead_countries": ["az"]
   }
 }

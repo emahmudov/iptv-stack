@@ -4,3 +4,9 @@ __pycache__/
 *.pyc
 
 .DS_Store
+
+private/
+config/private.m3u
+
+.home-check/
+home-verified.json

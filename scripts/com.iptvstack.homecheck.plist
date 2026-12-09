@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  launchd template: run scripts/home-check.sh every 3 hours.
+  Install (replace the placeholders, then load):
+    sed -e "s#__REPO_DIR__#$PWD#g" -e "s#__HOME__#$HOME#g" scripts/com.iptvstack.homecheck.plist \
+      > ~/Library/LaunchAgents/com.iptvstack.homecheck.plist
+    launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.iptvstack.homecheck.plist
+  Uninstall:
+    launchctl bootout gui/$(id -u)/com.iptvstack.homecheck
+    rm ~/Library/LaunchAgents/com.iptvstack.homecheck.plist
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.iptvstack.homecheck</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>__REPO_DIR__/scripts/home-check.sh</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>__REPO_DIR__</string>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+  </dict>
+  <key>StartInterval</key>
+  <integer>10800</integer>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>ProcessType</key>
+  <string>Background</string>
+  <key>LowPriorityIO</key>
+  <true/>
+  <key>StandardOutPath</key>
+  <string>__HOME__/Library/Logs/iptv-homecheck.log</string>
+  <key>StandardErrorPath</key>
+  <string>__HOME__/Library/Logs/iptv-homecheck.log</string>
+</dict>
+</plist>

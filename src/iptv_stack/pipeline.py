@@ -3,19 +3,137 @@ from __future__ import annotations
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Dict, List
+from typing import Dict, List, Optional, Tuple
 from urllib.parse import urlparse
 import json
 
 from .check import health_check_with_fallback
 from .classify import classify_entries
-from .fetch import fetch_sources
+from .fetch import fetch_sources, fetch_text
+from .history import DEFAULT_PRUNE_AFTER_HOURS, parse_history, serialize_history, update_history
+from .home import apply_home_results, load_home_results
 from .m3u import render_m3u, render_m3u_country_grouped
 from .models import Source, StreamEntry, normalize_text
 
 
 def load_json(path: Path) -> Dict[str, object]:
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+class BuildRefused(RuntimeError):
+    """The generated output failed a publication safety check."""
+
+
+GUARDED_COUNTRIES = ("az", "tr", "ru", "en")
+REGION_GATE_STATUS = {401, 403, 451}
+
+
+def _count(value: object) -> Optional[int]:
+    return value if isinstance(value, int) and not isinstance(value, bool) and value >= 0 else None
+
+
+def _dict(value: object) -> Dict[str, object]:
+    return value if isinstance(value, dict) else {}
+
+
+def _url_host(url: str) -> str:
+    try:
+        return (urlparse(url).hostname or "").lower()
+    except ValueError:
+        return ""
+
+
+def _previous_report(url: str) -> Tuple[Optional[Dict[str, object]], str]:
+    if not url:
+        return None, "previous report URL not configured"
+    try:
+        previous = json.loads(fetch_text(url, timeout=8))
+    except Exception as exc:
+        return None, f"previous report unavailable: {exc}"
+    if not isinstance(previous, dict):
+        return None, "previous report unavailable: not a JSON object"
+    return previous, "loaded"
+
+
+def _previous_verified_total(previous: Optional[Dict[str, object]], status: str) -> Tuple[Optional[int], str]:
+    if previous is None:
+        return None, status
+    value = _count(_dict(previous.get("stats")).get("entries_verified"))
+    if value is None:
+        return None, "previous report has no comparable stats.entries_verified"
+    return value, "compared"
+
+
+def _required_source_drops(source_models: List[Source], source_report: List[Dict[str, object]],
+                           previous: Optional[Dict[str, object]], ratio: float) -> Tuple[List[str], str]:
+    """A required source that answers but returns (almost) nothing must not pass as ok."""
+    rows = {row.get("source"): row for row in source_report}
+    required = [s for s in source_models if s.enabled and s.required and _dict(rows.get(s.name)).get("ok") is True]
+    reasons = [f"required source returned no entries: {s.name}" for s in required
+               if not _count(rows[s.name].get("count"))]
+    previous_rows = previous.get("source_report") if previous is not None else None
+    if not isinstance(previous_rows, list):
+        return reasons, "skipped: previous report has no source_report"
+    before = {row.get("source"): _count(row.get("count")) for row in previous_rows if isinstance(row, dict)}
+    compared = 0
+    for source in required:
+        old = before.get(source.name)
+        if old is None:
+            continue
+        compared += 1
+        new = _count(rows[source.name].get("count")) or 0
+        if new and new < ratio * old:
+            reasons.append(f"required source {source.name}: {new} entries below {ratio:g} × previous {old}")
+    return reasons, f"compared {compared} required source(s)"
+
+
+def _country_drops(verified_by_country: Dict[str, int], previous: Optional[Dict[str, object]],
+                   countries: List[str], ratio: float, min_previous: int) -> Tuple[List[str], str]:
+    """A per-country collapse (e.g. all TR/RU gone) can hide inside the overall ratio guard."""
+    previous_counts = _dict(previous.get("stats")).get("verified_by_country") if previous is not None else None
+    if not isinstance(previous_counts, dict):
+        return [], "skipped: previous report has no stats.verified_by_country"
+    reasons, compared = [], 0
+    for country in countries:
+        old = _count(previous_counts.get(country))
+        if old is None or old < min_previous:
+            continue
+        compared += 1
+        new = verified_by_country.get(country, 0)
+        if new < ratio * old:
+            reasons.append(f"verified {country} {new} below {ratio:g} × previous {old}")
+    return reasons, f"compared {compared} countr{'y' if compared == 1 else 'ies'}"
+
+
+def _region_gated(entry: StreamEntry, gated_hosts: set, blocked_hosts: set) -> bool:
+    """Runner reached the provider (level 1-2) but the variant/segment answered 401/403/451.
+
+    Such hosts (Pluto via jmp2.uk) gate by viewer region and play from Azerbaijan. Never for
+    pinned/private/blocked entries, nor when a fresh home result says the URL fails at home.
+    """
+    if entry.pinned or entry.private or not 1 <= entry.check_level < 3:
+        return False
+    host = _url_host(entry.url)
+    if host not in gated_hosts or host in blocked_hosts:
+        return False
+    if entry.home_check_level is not None and entry.home_check_level < 3:
+        return False
+    return entry.check_error.split(":", 1)[0] in {"variant", "segment"} and entry.status_code in REGION_GATE_STATUS
+
+
+def _previous_history(url: str) -> Tuple[Dict[str, dict], str]:
+    """Best-effort read of the previous build's state/history.json."""
+    if not url:
+        return {}, "previous history URL not configured; started empty"
+    try:
+        channels = parse_history(fetch_text(url, timeout=15, max_bytes=50_000_000))
+    except Exception as exc:
+        return {}, f"previous history unavailable or invalid ({exc}); started empty"
+    return channels, f"loaded {len(channels)} channels"
+
+
+def _is_published(entry: StreamEntry) -> bool:
+    return entry.check_level >= 3 or entry.pinned or entry.graced or entry.region_gated
 
 
 # ---------------------------------------------------------------------------
@@ -53,14 +171,10 @@ def dedupe_with_fallbacks(
         if previous is None or entry.score > previous.score:
             unique_by_url[entry.url] = entry
 
-    # Group by normalized name (country-agnostic to catch cross-source duplicates)
+    # Group by country and stable channel identity.
     grouped: Dict[str, List[StreamEntry]] = defaultdict(list)
     for entry in unique_by_url.values():
-        key = entry.normalized_name()
-        if not key:
-            key = normalize_text(entry.extinf_attrs.get("tvg-name", ""))
-        if not key:
-            key = normalize_text(entry.url)
+        key = entry.dedup_key()
         grouped[key].append(entry)
 
     selected: List[StreamEntry] = []
@@ -73,7 +187,14 @@ def dedupe_with_fallbacks(
         fallback_pool = [alt.url for alt in alternates]
         for winner in winners:
             winner.fallback_urls = fallback_pool[:max_fallback_urls]
+            winner.fallback_entries = alternates[:max_fallback_urls]
             selected.append(winner)
+        # A pinned alternate remains independently published when another source wins.
+        for alternate in alternates:
+            if alternate.pinned and not any(winner.pinned for winner in winners):
+                alternate.fallback_urls = []
+                alternate.fallback_entries = []
+                selected.append(alternate)
 
     selected.sort(key=lambda item: (item.country, item.name.lower(), item.url))
     return selected
@@ -215,14 +336,16 @@ def _write_reports(
     reports_dir.mkdir(parents=True, exist_ok=True)
 
     reason_counter = Counter(
-        entry.check_error for entry in dead if entry.check_error
+        entry.check_error for entry in all_checked if entry.check_level < 3 and entry.check_error
     )
     verification_report = {
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "total_checked": len(all_checked),
         "strict_total": len(strict),
+        "verified_total": len(strict),
         "relaxed_total": len(relaxed),
         "dead_total": len(dead),
+        "candidate_total": len([e for e in all_checked if 1 <= e.check_level < 3 and not _is_published(e)]),
         "failed_reason_counts": dict(reason_counter.most_common()),
     }
     (reports_dir / "verification-report.json").write_text(
@@ -274,26 +397,33 @@ def build_dataset(
 
     fetch_conf = profile_data.get("fetch", {})
     check_conf = profile_data.get("healthcheck", {})
-    tiers_conf = profile_data.get("tiers", {})
+    safety_conf = profile_data.get("safety", {})
     channel_conf = profile_data.get("channel_selection", {})
     groups_conf = profile_data.get("groups", {})
 
     countries = groups_conf.get("countries", [])
     categories = groups_conf.get("categories", [])
     prefer_https = bool(channel_conf.get("prefer_https", True))
-    strict_min_level = int(tiers_conf.get("strict_min_level", 2))
-    relaxed_min_level = int(tiers_conf.get("relaxed_min_level", 1))
 
     source_models = [
         Source(
             name=str(item.get("name")),
-            url=str(item.get("url")),
+            url=str(item.get("url", item.get("api_base", ""))),
             enabled=bool(item.get("enabled", True)),
             weight=int(item.get("weight", 50)),
             tags=[str(tag) for tag in item.get("tags", [])],
+            type=str(item.get("type", "m3u")),
+            api_base=str(item.get("api_base", "https://iptv-org.github.io/api")),
+            select=item.get("select", {}),
+            group_country_map=item.get("group_country_map", {}),
+            include_groups=item.get("include_groups", []),
+            pinned=bool(item.get("pinned", False)),
+            private=bool(item.get("private", False)),
+            required=bool(item.get("required", False)) and not bool(item.get("optional", False)),
+            optional=bool(item.get("optional", False)),
         )
         for item in sources_data.get("sources", [])
-        if item.get("name") and item.get("url")
+        if item.get("name") and (item.get("url") or item.get("type") == "iptv-org-api")
     ]
 
     # Step 1: Fetch
@@ -310,8 +440,21 @@ def build_dataset(
         countries=countries,
         categories=categories,
         overrides=overrides_data,
+        tvg_country_map=profile_data.get("tvg_country_map"),
     )
     print(f"[2/7] Classified {len(raw_entries)} entries")
+
+    blocklist_path = sources_path.parent / "blocklist.json"
+    blocked_hosts = set(load_json(blocklist_path).get("hosts", [])) if blocklist_path.exists() else set()
+    raw_entries = [e for e in raw_entries if _url_host(e.url) not in blocked_hosts]
+
+    # Keep private streams outside every published artifact and report.
+    private_entries = [e for e in raw_entries if e.private]
+    private_urls = {e.url for e in private_entries}
+    raw_entries = [e for e in raw_entries if not e.private]
+    private_dir = output_dir.parent / "private"
+    private_dir.mkdir(parents=True, exist_ok=True)
+    (private_dir / "all.m3u").write_text(render_m3u(private_entries, title="Private IPTV"), encoding="utf-8")
 
     # Step 2.5: Filter NSFW/adult content
     nsfw_keywords = [
@@ -342,6 +485,8 @@ def build_dataset(
     )
     total_fallbacks = sum(len(e.fallback_urls) for e in selected)
     print(f"[4/7] Deduped to {len(selected)} channels ({total_fallbacks} fallback URLs)")
+    # The checker may switch an entry to a fallback; home results can still vouch for the original.
+    originals = {id(e): (e.url, dict(e.extinf_attrs)) for e in selected}
 
     # Step 5: Health-check with fallback
     if bool(check_conf.get("enabled", True)):
@@ -357,16 +502,77 @@ def build_dataset(
     else:
         for entry in selected:
             entry.alive = None
-            entry.check_level = 1  # assume alive if not checked
+            entry.check_level = 0
+            entry.check_error = "not_checked"
+
+    for entry in selected:
+        if entry.pinned:
+            entry.runner_check_level = entry.check_level
+            entry.runner_error = entry.check_error
+
+    # Step 5b: Home verification — probe results from the viewer's network (Azerbaijan).
+    home_conf = profile_data.get("home_verification", {})
+    home_report: Dict[str, object] = {"enabled": bool(home_conf.get("enabled", False)),
+                                      "matched": 0, "promoted": 0, "demoted": 0, "switched": 0}
+    home_results: Dict[str, Dict[str, object]] = {}
+    if home_report["enabled"]:
+        home_results, home_status = load_home_results(
+            str(home_conf.get("url", "")), float(home_conf.get("max_age_hours", 12)), fetch=fetch_text)
+        home_report.update(home_status)
+        if home_results:
+            home_report.update(apply_home_results(selected, home_results, originals))
+    else:
+        home_report["status"] = "disabled"
+
+    # Step 5c: Region gate — e.g. Pluto (jmp2.uk) answers the runner's variant request with 401,
+    # yet the same streams play from Baku: publish them, marked, instead of parking them in candidates.
+    gated_hosts = {str(h).lower() for h in check_conf.get("region_gated_hosts", ["jmp2.uk"])}
+    region_gated = [e for e in selected if _region_gated(e, gated_hosts, blocked_hosts)]
+    for entry in region_gated:
+        entry.region_gated = True
+        entry.extinf_attrs["x-region-gated"] = "1"
 
     # Step 6: Post-score
     for entry in selected:
         entry.score = post_score_entry(entry, prefer_https=prefer_https)
 
-    # Categorize by tier
-    strict = [e for e in selected if e.check_level >= strict_min_level]
-    relaxed = [e for e in selected if e.check_level >= relaxed_min_level]
-    dead = [e for e in selected if e.check_level < relaxed_min_level]
+    # Step 6b: Channel history — a recently verified channel survives a few failed runs.
+    history_conf = profile_data.get("history", {})
+    history_report: Dict[str, object] = {"enabled": bool(history_conf.get("enabled", False)),
+                                         "graced": 0, "dropped_after_fails": 0}
+    if history_report["enabled"]:
+        keep_runs = int(history_conf.get("keep_runs", 8))
+        previous_history, history_status = _previous_history(str(history_conf.get("previous_url", "")))
+        now_epoch = int(datetime.now(timezone.utc).timestamp())
+        outcome = update_history(
+            selected, previous_history, now_epoch, keep_runs=keep_runs,
+            grace_hours=float(history_conf.get("grace_hours", 24)),
+            max_consecutive_fails=int(history_conf.get("max_consecutive_fails", 3)),
+            prune_after_hours=float(history_conf.get("prune_after_hours", DEFAULT_PRUNE_AFTER_HOURS)),
+            grace_blocked=(lambda url: int(home_results[url]["level"]) < 3 if url in home_results else False),
+            forbidden=lambda url: _url_host(url) in blocked_hosts or url in private_urls,
+        )
+        (output_dir / "state").mkdir(parents=True, exist_ok=True)
+        (output_dir / "state" / "history.json").write_text(
+            serialize_history(outcome.channels, keep_runs, now_epoch), encoding="utf-8")
+        history_report.update({
+            "previous_url": str(history_conf.get("previous_url", "")),
+            "previous_status": history_status,
+            "channels_tracked": len(outcome.channels),
+            "graced": len(outcome.graced),
+            "dropped_after_fails": outcome.dropped_after_fails,
+            "grace_expired": outcome.grace_expired,
+            "grace_blocked_by_home": outcome.grace_blocked_by_home,
+            "dropped_blocked_or_private": outcome.dropped_blocked_or_private,
+        })
+    else:
+        history_report["status"] = "disabled"
+
+    # Only media-verified (runner or home), pinned, graced or region-gated streams enter public playlists.
+    strict = [e for e in selected if _is_published(e)]
+    relaxed = strict
+    candidates = [e for e in selected if not _is_published(e) and 1 <= e.check_level < 3]
+    dead = [e for e in selected if not _is_published(e) and e.check_level == 0]
 
     strict.sort(key=lambda e: (-e.score, e.country, e.name.lower()))
     relaxed.sort(key=lambda e: (-e.score, e.country, e.name.lower()))
@@ -377,7 +583,7 @@ def build_dataset(
     country_titles = {str(item.get("id")): str(item.get("title")) for item in countries}
     category_titles = {str(item.get("id")): str(item.get("title")) for item in categories}
 
-    # Relaxed tier -> dist/ (main, backward compatible)
+    # Verified tier -> dist/ and dist/strict/
     assign_group_title(relaxed, country_titles=country_titles, category_titles=category_titles)
     write_outputs(
         relaxed, output_dir=output_dir,
@@ -394,7 +600,19 @@ def build_dataset(
         playlist_title="Custom Auto IPTV (Strict)",
     )
 
-    print(f"[6/7] Wrote outputs: {len(relaxed)} relaxed, {len(strict)} strict")
+    (output_dir / "candidates.m3u").write_text(
+        render_m3u(candidates, title="Candidate IPTV"), encoding="utf-8")
+    # Streams the runner could not open at all, for countries the home check should retry.
+    recheck = {str(c).lower() for c in home_conf.get("recheck_dead_countries", ["az"])}
+    home_targets: List[StreamEntry] = []
+    for entry in dead:
+        if entry.country in recheck:
+            home_targets.append(entry)
+            home_targets.extend(entry.fallback_entries)
+    (output_dir / "state").mkdir(parents=True, exist_ok=True)
+    (output_dir / "state" / "home-targets.m3u").write_text(
+        render_m3u(home_targets, title="Home re-check targets"), encoding="utf-8")
+    print(f"[6/7] Wrote outputs: {len(strict)} verified, {len(candidates)} candidates")
 
     # Reports
     _write_reports(
@@ -404,6 +622,9 @@ def build_dataset(
         relaxed=relaxed,
         dead=dead,
     )
+    reports_dir = output_dir / "reports"
+    (reports_dir / "pinned-status.json").write_text(
+        json.dumps([e.to_dict() for e in selected if e.pinned], ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"[7/7] Reports generated")
 
     # Build summary
@@ -414,15 +635,61 @@ def build_dataset(
         "entries_fetched_raw": len(raw_entries),
         "entries_after_dedupe": len(selected),
         "entries_strict": len(strict),
+        "entries_verified": len(strict),
         "entries_relaxed": len(relaxed),
         "entries_dead": len(dead),
+        "entries_candidates": len(candidates),
+        "entries_private": len(private_entries),
+        "entries_graced": int(history_report["graced"]),
+        "entries_dropped_after_fails": int(history_report["dropped_after_fails"]),
+        "entries_home_promoted": int(home_report["promoted"]),
+        "entries_home_demoted": int(home_report["demoted"]),
+        "entries_region_gated": len(region_gated),
         "total_fallback_urls": total_fallbacks,
     }
+    guarded = [str(c).lower() for c in safety_conf.get("guarded_countries", GUARDED_COUNTRIES)]
+    verified_by_country = {country: 0 for country in guarded}
+    verified_by_country.update(Counter(entry.country for entry in strict))
+    stats["verified_by_country"] = dict(sorted(verified_by_country.items()))
+    required_failed = [source.name for source in source_models if source.enabled and source.required
+                       and not any(row.get("source") == source.name and row.get("ok") is True
+                                   for row in source_report)]
+    refusal_reasons = [f"required source failed: {name}" for name in required_failed]
+    verified_total = stats["entries_verified"]
+    minimum = int(safety_conf.get("min_verified_total", 0))
+    if verified_total < minimum:
+        refusal_reasons.append(f"verified total {verified_total} below minimum {minimum}")
+    previous, previous_status = _previous_report(str(safety_conf.get("previous_report_url", "")))
+    previous_total, previous_status = _previous_verified_total(previous, previous_status)
+    ratio = float(safety_conf.get("min_ratio_vs_previous", 0))
+    if previous_total is not None and verified_total < ratio * previous_total:
+        refusal_reasons.append(
+            f"verified total {verified_total} below {ratio:g} × previous total {previous_total}")
+    source_reasons, source_status = _required_source_drops(
+        source_models, source_report, previous, float(safety_conf.get("min_required_source_ratio_vs_previous", 0.5)))
+    country_reasons, country_status = _country_drops(
+        verified_by_country, previous, guarded, float(safety_conf.get("min_country_ratio_vs_previous", 0.5)),
+        int(safety_conf.get("country_guard_min_previous", 20)))
+    refusal_reasons += source_reasons + country_reasons
     summary = {
+        "built_at_utc": datetime.now(timezone.utc).isoformat(),
         "stats": stats,
         "source_report": source_report,
+        "history": history_report,
+        "home_verification": home_report,
+        "safety": {
+            "previous_check": previous_status,
+            "previous_verified_total": previous_total,
+            "required_source_check": source_status,
+            "country_check": country_status,
+            "refusal_reasons": refusal_reasons,
+        },
     }
     (output_dir / "build-report.json").write_text(
         json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8",
     )
+    if refusal_reasons:
+        message = "BUILD REFUSED: " + "; ".join(refusal_reasons)
+        print(message)
+        raise BuildRefused(message)
     return summary

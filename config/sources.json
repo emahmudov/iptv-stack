@@ -3,65 +3,155 @@
     {
       "name": "iptv-org-country-az",
       "url": "https://iptv-org.github.io/iptv/countries/az.m3u",
-      "enabled": true,
+      "enabled": false,
       "weight": 100,
-      "tags": ["az"]
+      "tags": [
+        "az"
+      ]
     },
     {
       "name": "iptv-org-language-aze",
       "url": "https://iptv-org.github.io/iptv/languages/aze.m3u",
-      "enabled": true,
+      "enabled": false,
       "weight": 100,
-      "tags": ["az"]
+      "tags": [
+        "az"
+      ]
     },
     {
       "name": "community-az-playlist",
       "url": "https://gist.githubusercontent.com/rauf038/56298a1cf2d0132f3fb0b774334b3a78/raw/AZ_Playlist.m3u",
-      "enabled": true,
+      "enabled": false,
       "weight": 95,
-      "tags": ["az"]
+      "tags": [
+        "az"
+      ]
     },
     {
       "name": "iptv-org-country-tr",
       "url": "https://iptv-org.github.io/iptv/countries/tr.m3u",
-      "enabled": true,
+      "enabled": false,
       "weight": 95,
-      "tags": ["tr"]
+      "tags": [
+        "tr"
+      ]
     },
     {
       "name": "iptv-org-country-ru",
       "url": "https://iptv-org.github.io/iptv/countries/ru.m3u",
-      "enabled": true,
+      "enabled": false,
       "weight": 95,
-      "tags": ["ru"]
+      "tags": [
+        "ru"
+      ]
     },
     {
       "name": "iptv-org-language-eng",
       "url": "https://iptv-org.github.io/iptv/languages/eng.m3u",
       "enabled": true,
       "weight": 90,
-      "tags": ["en"]
+      "tags": [
+        "en"
+      ]
     },
     {
       "name": "iptv-org-category-sport",
       "url": "https://iptv-org.github.io/iptv/categories/sports.m3u",
       "enabled": true,
       "weight": 85,
-      "tags": ["sport"]
+      "tags": [
+        "sport"
+      ]
     },
     {
       "name": "iptv-org-category-movies",
       "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
       "enabled": true,
       "weight": 85,
-      "tags": ["cinema"]
+      "tags": [
+        "cinema"
+      ]
     },
     {
       "name": "custom-kanal-top",
       "url": "https://kanal.top/570.m3u8",
-      "enabled": true,
+      "enabled": false,
       "weight": 80,
-      "tags": ["mixed"]
+      "tags": [
+        "mixed"
+      ]
+    },
+    {
+      "name": "iptv-org-api",
+      "type": "iptv-org-api",
+      "api_base": "https://iptv-org.github.io/api",
+      "enabled": true,
+      "weight": 100,
+      "select": {
+        "countries": [
+          "AZ",
+          "TR",
+          "RU"
+        ],
+        "languages": [
+          "aze"
+        ],
+        "categories": [],
+        "keep_orphans": true,
+        "broadcast_areas": [
+          "c/AZ",
+          "c/TR",
+          "c/RU"
+        ]
+      },
+      "required": true,
+      "_comment": "API only for AZ/TR/RU (the generated country playlists drop many of them); English, sports and movies stay on iptv-org's filtered playlists — the raw API has ~13k English streams, mostly US-only."
+    },
+    {
+      "name": "free-tv",
+      "type": "m3u",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+      "enabled": true,
+      "weight": 95,
+      "include_groups": [
+        "Azerbaijan",
+        "Turkey",
+        "Russia",
+        "UK",
+        "USA"
+      ],
+      "group_country_map": {
+        "Azerbaijan": "az",
+        "Turkey": "tr",
+        "Russia": "ru",
+        "UK": "en",
+        "USA": "en"
+      }
+    },
+    {
+      "name": "az-curated",
+      "type": "m3u",
+      "url": "config/az-curated.m3u",
+      "enabled": true,
+      "weight": 120,
+      "pinned": true,
+      "tags": [
+        "az"
+      ],
+      "required": true
+    },
+    {
+      "name": "private-local",
+      "type": "m3u",
+      "url": "config/private.m3u",
+      "enabled": true,
+      "weight": 120,
+      "tags": [
+        "az"
+      ],
+      "private": true,
+      "optional": true,
+      "_comment": "Gitignored local file for entries that must stay out of the public repo and Pages; a missing file (e.g. on the runner) is skipped. Never required."
     }
   ]
 }

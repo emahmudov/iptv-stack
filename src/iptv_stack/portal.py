@@ -181,7 +181,7 @@ def build_portal(channels_json_path: Path, output_html_path: Path, title: str) -
   <div class="wrap">
     <section class="hero">
       <h1>{title}</h1>
-      <p>Auto-generated playlist portal. Filter channels by name, country, category and tier.</p>
+      <p>Auto-generated playlist portal. Filter verified channels by name, country, and category.</p>
     </section>
     <div class="controls">
       <input id="search" type="search" placeholder="Search channel..." />
@@ -193,13 +193,12 @@ def build_portal(channels_json_path: Path, output_html_path: Path, title: str) -
       </select>
       <select id="tierFilter">
         <option value="">All tiers</option>
-        <option value="strict">Strict</option>
-        <option value="relaxed">Relaxed</option>
+        <option value="verified">Verified</option>
       </select>
     </div>
     <div class="footer-links">
-      <a href="../all.m3u">Download all.m3u (relaxed)</a>
-      <a href="../strict/all.m3u">Download strict.m3u</a>
+      <a href="../all.m3u">Download verified all.m3u</a>
+      <a href="../strict/all.m3u">Download strict.m3u (verified)</a>
       <a href="../by-country/all.m3u">All by-country</a>
       <a href="../by-category/all.m3u">All by-category</a>
       <a href="../by-country/az.m3u">AZ list</a>
@@ -258,8 +257,8 @@ def build_portal(channels_json_path: Path, output_html_path: Path, title: str) -
 
     function rowHtml(item) {{
       const tags = (item.categories || []).map((cat) => `<span class="chip">${{cat}}</span>`).join("");
-      const tier = item.tier || "relaxed";
-      const tierClass = tier === "strict" ? "tier-strict" : "tier-relaxed";
+      const tier = item.tier || "verified";
+      const tierClass = tier === "verified" ? "tier-strict" : "tier-relaxed";
       const tierLabel = tier[0].toUpperCase() + tier.slice(1);
       const levelInfo = item.check_level !== undefined ? ` (L${{item.check_level}})` : "";
       const button = item.url ? `<button class="button" onclick="copyUrl('${{item.url.replace(/'/g, "\\\\'")}}')">Copy URL</button>` : `<button class="button" disabled>No URL</button>`;
@@ -292,9 +291,8 @@ def build_portal(channels_json_path: Path, output_html_path: Path, title: str) -
       }});
 
       rowsEl.innerHTML = filtered.map(rowHtml).join("");
-      const strictCount = filtered.filter(c => c.tier === "strict").length;
-      const relaxedCount = filtered.filter(c => c.tier === "relaxed").length;
-      statsEl.textContent = `Showing ${{filtered.length}} / ${{CHANNELS.length}} channels (${{strictCount}} strict, ${{relaxedCount}} relaxed)`;
+      const strictCount = filtered.filter(c => c.tier === "verified").length;
+      statsEl.textContent = `Showing ${{filtered.length}} / ${{CHANNELS.length}} channels (${{strictCount}} verified)`;
     }}
 
     [searchEl, countryEl, categoryEl, tierEl].forEach((el) => el.addEventListener("input", render));

@@ -1,0 +1,60 @@
+{
+  "_comment": "Channels served by `python -m iptv_stack serve-home` at /play/<id>. Keys starting with _ are ignored; \"enabled\": false skips a channel. yodaplayer: token from the official player page (bound to this machine's IP + User-Agent), stream URL from the page's bundle.js ({stream:\"…\"}) or from channel_config_url/channel_key, HLS proxied. allow_hosts: the only hosts /proxy/<id> may fetch (a host matches itself and its subdomains).",
+  "channels": [
+    {
+      "id": "naxcivan-tv",
+      "name": "Naxçıvan TV",
+      "type": "yodaplayer",
+      "page_url": "https://yodaplayer.yodacdn.net/ntvpop/index.php",
+      "referrer": "https://ntv.az/",
+      "allow_hosts": ["yodacdn.net"],
+      "tvg_id": "NaxcivanTV.az",
+      "logo": "https://live.ntv.az/ntv.png?v=3",
+      "group_title": "Azerbaijan"
+    },
+    {
+      "id": "kanal-35",
+      "name": "Kanal 35",
+      "type": "yodaplayer",
+      "page_url": "https://live.ntv.az/",
+      "channel_config_url": "https://live.ntv.az/channel.config.js",
+      "channel_key": "kanal35",
+      "allow_hosts": ["yodacdn.net"],
+      "tvg_id": "Kanal35.az",
+      "logo": "https://live.ntv.az/kanal35.png",
+      "group_title": "Azerbaijan"
+    },
+    {
+      "id": "qafqaz-tv",
+      "name": "Qafqaz TV",
+      "type": "yodaplayer",
+      "page_url": "https://yodaplayer.yodacdn.net/qafqazwebsite/index.php",
+      "referrer": "https://qafqaztv.az/",
+      "allow_hosts": ["yodacdn.net"],
+      "tvg_id": "QafqazTV.az",
+      "group_title": "Azerbaijan"
+    }
+  ],
+  "_examples": [
+    {
+      "_comment": "YouTube live: resolved with `yt-dlp -g`, cached ~1 h, 302 to the HLS manifest; 503 when the channel is not live. Move into \"channels\" to use.",
+      "id": "example-youtube",
+      "name": "Example YouTube Live",
+      "type": "youtube",
+      "url": "https://www.youtube.com/@handle/live",
+      "tvg_id": "",
+      "group_title": "Azerbaijan"
+    },
+    {
+      "_comment": "Static URL: 302 when no headers are needed; proxied (allow_hosts defaults to the URL host) when referrer/user_agent is set.",
+      "id": "example-static",
+      "name": "Example Static",
+      "type": "static",
+      "url": "https://example.com/live/index.m3u8",
+      "referrer": "https://example.com/",
+      "user_agent": "Mozilla/5.0",
+      "allow_hosts": ["example.com"],
+      "group_title": "Azerbaijan"
+    }
+  ]
+}
